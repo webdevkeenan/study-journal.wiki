@@ -133,8 +133,6 @@ As far the span keyword goes: You can use it to fill the space after your starti
 
 ```
 
-[BOOKMARK - IN PROGRESS]
-
 ## The Grid Area Property is AWESOME.
 
 This is the happiest I have ever been with a layout property since understanding margin: 0 auto will center block elements with a specified width. You can specify the position by assigning names within a grid. The name must be exactly the same as what you entered in the grid. Soace can be created by using a period in the place of a name.
