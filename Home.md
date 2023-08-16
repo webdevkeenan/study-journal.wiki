@@ -8,7 +8,7 @@ To Record What I learn to reinforce techniques and create a resource for me to r
 
 * Watch/Read A Section.
 * Take notes about the section I just read.
-* Build something with the knowledge I obtained.
+* Build something a project with the knowledge I obtained.
 
 ## Section
 
