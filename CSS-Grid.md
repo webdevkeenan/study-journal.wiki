@@ -210,18 +210,18 @@ When you define tracks with the grid-template property the elements within the t
 
 # Creating Responsive Grids
 
-## Minmax Function
+### Minmax Function
 
-## Combining minmax function with repeat function.
+### Combining minmax function with repeat function.
 
-## Responsive Grid with Media Queries
+### Responsive Grid with Media Queries
 
-## Responsively Changing Grid Template Areas.
+### Responsively Changing Grid Template Areas.
 
-## Responsively Changing Grid Template Areas
+### Responsively Changing Grid Template Areas
 
-## Automatic Responsiveness with Auto FIt
+### Automatic Responsiveness with Auto FIt
 
-## Practice Defining a Responsive Layout
+### Practice Defining a Responsive Layout
 
-## Comparing auto-fill and auto-fit
+### Comparing auto-fill and auto-fit
