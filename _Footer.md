@@ -1,1 +1,1 @@
-![problem-solving-is-writing-an-original-program-that](https://github.com/webdevkeenan/study-journal/assets/42125735/5a8fee33-9bb3-44bb-bcca-f6382fe8c295)
+![problem-solving-is-writing-an-original-program-that2](https://github.com/webdevkeenan/study-journal/assets/42125735/ff8491e4-dcd3-4543-8138-f558b990caf9)
