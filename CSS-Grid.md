@@ -208,3 +208,5 @@ When you define tracks with the grid-template property the elements within the t
 + Grid-auto columns and the implicit grid.
   + Addresses elements that are added outside the bounds of the explicitly defined grid.
 
+# Creating Responsive Grids
+
