@@ -194,7 +194,7 @@ Empty spaces can be created by using a period in place of a name. As far as I ca
 ```
 ![Screenshot from 2023-08-14 18-16-30](https://github.com/webdevkeenan/product_landing-page/assets/42125735/8c7b4c9f-4f36-4186-8d13-74119df72754)
 
-### The Implicit Grid.
+## The Implicit Grid.
 
 When you define tracks with the grid-template property the elements within the track refer to the explicit grid. The free space outside of the *explicit* grid refers to the *implicit* grid. If the element is too big it will overflow outside of the grid container but you can control it automatically with the grid auto row property.
 
