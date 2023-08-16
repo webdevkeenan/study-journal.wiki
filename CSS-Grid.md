@@ -200,4 +200,11 @@ Empty spaces can be created by using a period in place of a name. As far as I ca
 
 When you define tracks with the grid-template property the elements within the track refer to the explicit grid. The free space outside of the *explicit* grid refers to the *implicit* grid. If the element is too big it will overflow outside of the grid container but you can control it automatically with the grid auto row property.
 
+------------------------------------------------------ NOTE TO SELF: Stopped STUDYING Here!
+
+grid-auto-flow: row (and column)
+
+  grid-auto-flow: column row dense;
+
+grid-auto columns and the implicit grid.
 
