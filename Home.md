@@ -1,1 +1,5 @@
-Welcome to the study-journal wiki!
+# Welcome to the study-journal wiki!
+
+## Objective
+
+To Record What I learn to reinforce techniques and create a resource for me to refer to as I work on projects.
