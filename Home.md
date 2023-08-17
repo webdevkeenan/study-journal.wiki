@@ -7,8 +7,9 @@ To Record What I learn to reinforce techniques and create a resource for me to r
 ## Study Tip
 
 1.  Watch/Read A Section.
-2.  Take notes about the section I just read.
-3.  Build something a project with the knowledge I obtained.
+2.  Write about the section I just read to check my understanding.
+3.  Build a small project with what I learned.
+4.  Correct any flaws in what I wrote.
 
 ## Section
 
