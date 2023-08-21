@@ -13,4 +13,4 @@ To Record What I learn to reinforce techniques and create a resource for me to r
 
 ## Section
 
-+ ### [CSS GRID](https://github.com/webdevkeenan/study-journal/wiki/CSS-Grid) *[In Progress]*
++ ### [CSS GRID](https://github.com/webdevkeenan/study-journal/wiki/CSS-Grid) **[Complete]**
