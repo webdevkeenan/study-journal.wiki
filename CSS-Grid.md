@@ -245,7 +245,7 @@ Combining the CSS Grid with Media queries is a great way to make responsive layo
     margin: 0 auto;
     border: 2px solid black;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
    /*  grid-template-rows: repeat(4, 1fr); */
 }
 
