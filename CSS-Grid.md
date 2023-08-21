@@ -250,7 +250,7 @@ Combining the CSS Grid with Media queries is a great way to make responsive layo
 }
 
 ```
-
+* Note this gif displays auto-fill in action. I will explain the difference below.
 ![7whpfl](https://github.com/webdevkeenan/study-journal/assets/42125735/b4ec55aa-1f4a-4066-9e0c-2dcc5f371e47)
 
 
