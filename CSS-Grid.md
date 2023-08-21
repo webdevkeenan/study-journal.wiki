@@ -212,16 +212,52 @@ When you define tracks with the grid-template property the elements within the t
 
 ### Minmax Function
 
-### Combining minmax function with repeat function.
+You can make grids responsive by using the minmax function. The minmax function takes two values. The first value is the minimum and the second value is the maximum. This can be used to specify that the grid-items can get no larger than a fixed unit and no smaller than a fixed unit. The example below shows this in action. 
 
-### Responsive Grid with Media Queries
+* Note this function can be combined with the repeat function. 
 
-### Responsively Changing Grid Template Areas.
+```
+.container {
+    width: 70%;
+    height: 1000px;
+    margin: 0 auto;
+    border: 2px solid black;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(100px, 400px));
+    grid-template-rows: repeat(4, 1fr);
+}
+```
+Grid items are unable to grow larger than 400px.
+![Screenshot from 2023-08-21 18-52-45](https://github.com/webdevkeenan/study-journal/assets/42125735/556090f1-c647-4438-a8df-bfb7c7c5dcfc)
 
-### Responsively Changing Grid Template Areas
+Grid items are unable to shrink smaller than 100px. The items begin to overflow at smaller screen sizes.
 
-### Automatic Responsiveness with Auto FIt
+![Screenshot from 2023-08-21 18-53-13](https://github.com/webdevkeenan/study-journal/assets/42125735/24f62c25-3e41-41d5-b8c8-10d611b7edae)
 
-### Practice Defining a Responsive Layout
+### Automatic Responsiveness with Auto Fit
 
-### Comparing auto-fill and auto-fit
+Combining the CSS Grid with Media queries is a great way to make responsive layouts. But perhaps an even more powerful tool (and my favorite) is the Auto Fit property. We use this this keyboard in the repeat function. Example:
+
+```
+.container {
+    width: 70%;
+    height: 500px;
+    margin: 0 auto;
+    border: 2px solid black;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+   /*  grid-template-rows: repeat(4, 1fr); */
+}
+
+```
+
+![7whp21](https://github.com/webdevkeenan/study-journal/assets/42125735/14a12e8e-52c2-44ad-8c97-84ee73365a3f)
+
+
+This is an extremely powerful tool and will make layouts much easier for me in the future. The important thing to understand is the difference between the *auto-fit* and *auto-fill* keywords.
+
+Auto-fit:
+
+Auto-fill:
+
+That's pretty much it! Time to practice by building cool projects.
