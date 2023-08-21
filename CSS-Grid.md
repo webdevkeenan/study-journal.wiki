@@ -257,11 +257,13 @@ Combining the CSS Grid with Media queries is a great way to make responsive layo
 This is an extremely powerful tool and will make layouts much easier for me in the future. The important thing to understand is the difference between the *auto-fit* and *auto-fill* keywords. Both keywords behave similarly but the key difference is that:
 
 Auto-fit: will fit as many columns as it can into the allocated space.
+![Screenshot from 2023-08-21 19-26-29](https://github.com/webdevkeenan/study-journal/assets/42125735/2e973747-9204-4746-b945-8c0faa9b0133)
 
 and
 
 Auto-fill: will fill as much space as it can, even if there is no content. It won't expand or grow them to fit the space.
 
-![Screenshot from 2023-08-21 19-24-46](https://github.com/webdevkeenan/study-journal/assets/42125735/4cadc490-2774-411f-a439-1ddbc523abee)
+![Screenshot from 2023-08-21 19-25-58](https://github.com/webdevkeenan/study-journal/assets/42125735/360e6347-ad20-440d-aa04-2d244f5239bf)
+
 
 That's pretty much it! Time to practice by building cool projects. 
