@@ -1,3 +1,7 @@
+1. Define. 
+2. Explain in my own words.
+3. Analogize. 
+
 # Binary
 
 # ASCII
