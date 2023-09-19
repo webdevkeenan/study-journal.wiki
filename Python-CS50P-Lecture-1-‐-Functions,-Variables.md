@@ -10,7 +10,7 @@ Any file that you create with the extension "Py" is a Python file.
 
 ## Python Interpreter
 
-Computers only understand zeros and ones. Python is not only a language of code but an interpreter that you install on your computer. (Sometimes it is preinstalled on some operating systems like Linux.)
+Computers only understand zeros and ones. Python is not only a language of code but an interpreter that translates the code into zeroes and ones that the computer can understand. You install Python on your computer. (Sometimes it is preinstalled on some operating systems like Linux.)
 
 ## Command Line Interface
 
