@@ -18,6 +18,10 @@ American Standard Code For Information Interchange. ACSII is 128 characters. It 
 
 "The Brain of the computer". It has memory on it. L1-L3 and it uses cores to make the computer "believe" it has more than one CPU running for better processing.
 
+![olivier-collet-JMwCe3w7qKk-unsplash](https://github.com/webdevkeenan/study-journal/assets/42125735/d9df11e3-5002-4111-b325-38a50ffa5453)
+
+
+
 # Systems On A Chip
 
 An integrated chip that connects most or all of the circuits of a chip through the motherboard.
@@ -26,13 +30,21 @@ An integrated chip that connects most or all of the circuits of a chip through t
 
 Random Access memory. The main memory of the computer that stores the applications you run while the computer is on. It passes this information to the CPU. When you turn off the computer then you lose all of the data in the ram.
 
+![olivier-collet-JMwCe3w7qKk-unsplash](https://github.com/webdevkeenan/study-journal/assets/42125735/3856c7f8-34b0-472e-a2ec-77e3befb3e8c)
+
+
+
 # Hard Drive
 
 Secondary memory. You can turn off the computer and the data will still be there. Hard drives can typically be found in a computer but there are also "portable" hard drives. You don't "delete" data from a hard drive. That takes special software. The hard drive simply "writes over" the existing data. SSDs have less life (How many times you can write to disk) than a traditional mechanical hard drive.
 
+![benjamin-lehman-GNyjCePVRs8-unsplash](https://github.com/webdevkeenan/study-journal/assets/42125735/eea73c4b-a6c0-412c-8d29-ba489800a3cb)
+
 # Flash Memory
 
 USB and SSDs are mostly made up of flash memory. (Solid state drives.) Secondary Memory with no moving parts.
+
+![sebastiaan-chia-BOVnFSDuQzs-unsplash](https://github.com/webdevkeenan/study-journal/assets/42125735/cea59087-3818-4d79-8754-0007053eae9f)
 
 # Funneling 
 
@@ -40,16 +52,30 @@ Transferring data from memory to the CPU for use.
 
 # Display Connectors 
 
-Display connects are most commonly the "tv" you use to view what is going on with your computer.
+Display connects are most commonly the "tv" you use to view what is going on with your computer. A computer monitor.
+
+![amy-hirschi-dVMWZDpCUlo-unsplash](https://github.com/webdevkeenan/study-journal/assets/42125735/3382c177-075e-4666-832b-aadc88e694d7)
+
 
 # USB 
 
 A cord that connects a device such as a cell phone to a computer. There are many types. A, B, and C. Micro and so on.
 
+![lucian-alexe-yh0UtueiZ-I-unsplash](https://github.com/webdevkeenan/study-journal/assets/42125735/883a9db5-a4bd-4d79-8979-bd928b58420a)
+
+
+
 # Wireless Communication
 
 Bluetooth and Wifi. Bluetooth connects devices to each other and Wifi connects your device to the internet.
 
+![praveen-kumar-mathivanan-yqLrqIsl294-unsplash](https://github.com/webdevkeenan/study-journal/assets/42125735/2d005ff5-7c0e-456f-aa91-08d84c722140)
+
+
 # Operating System
 
 You use an operating system to run programs on your computer. Most commonly through the GUI (Graphical User Interface) But also through the CLI. (Command Line Interface). There are many operating systems. Microsoft, Linux, and Mac. Linux has PLENTY of different distros. Ubuntu, Pop OS, Kali Linux (Whoop whoop that's the sound of the police!) You really don't want to use Kali Linux. Seriously "FBI. Open Up!"
+
+![Screenshot from 2023-09-17 08-38-08](https://github.com/webdevkeenan/study-journal/assets/42125735/799fdbe1-7060-4318-b802-9744e5b57793)
+
+
