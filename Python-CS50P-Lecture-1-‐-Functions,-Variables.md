@@ -15,7 +15,7 @@ Computers only understand zeros and ones. Python is not only a language of code 
 ## Command Line Interface
 
 Python can from Linux/Mac using the command line interface. (C.L.I)
-Just type in "python" or "python3" and hit enter. You can quit the program by entering: quit() and hitting the enter key.
+Just type in "python" or "python3" and hit enter. The 3 arrows (>>>) are the prompt that replaces the $ (Bash prompt). You can quit the program by entering: quit() and hitting the enter key.
 
 ![Screenshot from 2023-09-18 21-44-44](https://github.com/webdevkeenan/study-journal/assets/42125735/ce437ef3-cb66-46a8-badb-b3276fa17ff3)
 
