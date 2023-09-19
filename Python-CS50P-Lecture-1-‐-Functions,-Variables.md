@@ -1,7 +1,12 @@
 
 # [Link to Video](https://www.youtube.com/watch?v=JP7ITIXGpHk&list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V&index=2)
 
-## Hello Py
+## Hello.Py
+
+Any file that you create with the extension "Py" is a Python file.
+
+![Screenshot from 2023-09-18 21-20-22](https://github.com/webdevkeenan/study-journal/assets/42125735/9b0529c5-4f3c-4cfd-af95-3bfec10ec2a8)
+
 
 ## Python Interpreter. 
 
