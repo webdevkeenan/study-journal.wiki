@@ -30,7 +30,8 @@ An integrated chip that connects most or all of the circuits of a chip through t
 
 Random Access memory. The main memory of the computer that stores the applications you run while the computer is on. It passes this information to the CPU. When you turn off the computer then you lose all of the data in the ram.
 
-![olivier-collet-JMwCe3w7qKk-unsplash](https://github.com/webdevkeenan/study-journal/assets/42125735/3856c7f8-34b0-472e-a2ec-77e3befb3e8c)
+![luan-gjokaj-y4_xZ3cs96w-unsplash](https://github.com/webdevkeenan/study-journal/assets/42125735/f5dcd711-6805-4e82-8e72-519387f8f1e7)
+
 
 
 
