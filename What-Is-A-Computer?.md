@@ -1,6 +1,3 @@
-1. Define. 
-2. Explain in my own words.
-3. Analogize. 
 
 # Binary
 
@@ -45,7 +42,8 @@ Secondary memory. You can turn off the computer and the data will still be there
 
 USB and SSDs are mostly made up of flash memory. (Solid state drives.) Secondary Memory with no moving parts.
 
-![sebastiaan-chia-BOVnFSDuQzs-unsplash](https://github.com/webdevkeenan/study-journal/assets/42125735/cea59087-3818-4d79-8754-0007053eae9f)
+![sara-kurfess-9Eid2zc_Veo-unsplash](https://github.com/webdevkeenan/study-journal/assets/42125735/f7a74602-9c66-4534-97b0-003e27fc3a89)
+
 
 # Funneling 
 
