@@ -8,7 +8,9 @@ Any file that you create with the extension "Py" is a Python file.
 ![Screenshot from 2023-09-18 21-20-22](https://github.com/webdevkeenan/study-journal/assets/42125735/9b0529c5-4f3c-4cfd-af95-3bfec10ec2a8)
 
 
-## Python Interpreter. 
+## Python Interpreter
+
+Computers only understand zeros and ones. Python is not only a language of code but an interpreter that you install on your computer. (Sometimes it is preinstalled on some operating systems like Linux.)
 
 ## Command Line Interface
 
