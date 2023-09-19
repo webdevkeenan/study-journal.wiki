@@ -62,6 +62,8 @@ Just type in "python" or "python3" and hit enter. The 3 arrows (>>>) are the pro
 
 ## Return Values
 
+### Bonus - How to Read The Python Docs
 
-
++ https://docs.python.org/3/
++ [Python Documentation - How to read the Python Docs](https://www.youtube.com/watch?v=vYuvEWiffts)
 
