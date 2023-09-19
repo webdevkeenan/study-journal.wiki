@@ -13,7 +13,7 @@ Any file that you create with the extension "Py" is a Python file.
 ## Command Line Interface
 
 Python can from Linux/Mac using the command line interface. (C.L.I)
-Just type in "python" or "python3" and hit enter. 
+Just type in "python" or "python3" and hit enter. Keenan you use the command line everyday. Safe to say you can skip this one!
 
 ![Screenshot from 2023-09-18 21-22-26](https://github.com/webdevkeenan/study-journal/assets/42125735/94f3ad8b-89e4-4f3d-af90-9e86b522c5b1)
 
