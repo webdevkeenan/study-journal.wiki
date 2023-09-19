@@ -14,8 +14,6 @@ True or False. Yes or No. This is how a computer reads everything. The number be
 
 American Standard Code For Information Interchange. ACSII is 128 characters. It uses binary to interpret characters. Unicode allows for far more characters to accommodate different languages besides American English.
 
-This is the way
-
 # CPU 
 
 "The Brain of the computer". It has memory on it. L1-L3 and it uses cores to make the computer "believe" it has more than one CPU running for better processing.
