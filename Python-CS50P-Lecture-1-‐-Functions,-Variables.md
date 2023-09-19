@@ -17,7 +17,8 @@ Computers only understand zeros and ones. Python is not only a language of code 
 Python can from Linux/Mac using the command line interface. (C.L.I)
 Just type in "python" or "python3" and hit enter. The 3 arrows (>>>) are the prompt that replaces the $ (Bash prompt). You can quit the program by entering: quit() and hitting the enter key. Think of the command line like a "printer". You type your code and print it out. Just like a physical printer. You can not edit what you printed.
 
-![Screenshot from 2023-09-18 21-44-44](https://github.com/webdevkeenan/study-journal/assets/42125735/ce437ef3-cb66-46a8-badb-b3276fa17ff3)
+![Screenshot from 2023-09-18 21-48-15](https://github.com/webdevkeenan/study-journal/assets/42125735/5a496533-6a5f-476a-9e64-06785d98e855)
+
 
 ## Functions, arguments, and side effects.
 
