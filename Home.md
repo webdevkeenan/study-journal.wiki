@@ -14,3 +14,4 @@ To Record What I learn to reinforce techniques and create a resource for me to r
 ## Section
 
 + ### [CSS GRID](https://github.com/webdevkeenan/study-journal/wiki/CSS-Grid) **[Complete]**
++ ### [Python CS50P Lecture 1](https://github.com/webdevkeenan/study-journal/wiki/Python-CS50P-Lecture-1-%E2%80%90-Functions,-Variables) ***[In Progress]***
