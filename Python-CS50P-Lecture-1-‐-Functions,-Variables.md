@@ -22,6 +22,12 @@ Just type in "python" or "python3" and hit enter. The 3 arrows (>>>) are the pro
 
 ## Functions, arguments, and side effects.
 
+Functions are very basic actions or verbs that the computer will know what to do for you.
+
+'''
+print()
+'''
+
 ## Bugs and Debugging
 
 ## VS Code
