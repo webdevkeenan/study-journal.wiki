@@ -51,9 +51,25 @@ print("hello, world"
 
 ## VS Code
 
-VS Code is a Integrated Development Enviorment. It's purpose is to allow you to write code. You can use the terminal and git from within VS Code.
+VS Code is a Integrated Development Environment. It's purpose is to allow you to write code. You can use the terminal and git from within VS Code.
 
 ## Return Values and Variables
+
+You can think of a return value asking a question to a function and the function returning an answer. YOu need to use a variable to get a return value. A variable can store a value. Create descriptive terms when naming variables. The main purpose of using variables is to store data to reuse (call) it later.
+
+A single = sign is the assignment operator. You want to assign from right to left.
+
+```
+name = input("What's your name? ")
+print("hello,")
+print(name)
+
+Output:
+What's your name? Keenan
+hello,
+Keenan
+
+```
 
 ## Comments and Pseudocode
 
