@@ -24,9 +24,21 @@ Just type in "python" or "python3" and hit enter. The 3 arrows (>>>) are the pro
 
 Functions are very basic actions or verbs that the computer will know what to do for you.
 
-'''
+```
 print()
-'''
+```
+
+An argument is an input to a function that somehow influences it's behavior. (Within the parenthesis of a function)
+
+```
+print("hello world")
+
+```
+
+A Side effect modifies a state variable values outside of it's local environment. It can be visual or audio. In the example below the printed word "Hello, World" is the side effect.
+
+![Screenshot from 2023-09-19 21-02-06](https://github.com/webdevkeenan/study-journal/assets/42125735/6fa53d80-ef21-489a-9c29-fd465d15c771)
+
 
 ## Bugs and Debugging
 
