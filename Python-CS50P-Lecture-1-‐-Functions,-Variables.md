@@ -42,7 +42,16 @@ A Side effect modifies a state variable values outside of it's local environment
 
 ## Bugs and Debugging
 
+Mistakes in your program/code.  Bugs are mistakes in your problem to solve. Computers take you literally and will not work. The example below will not run because it is missing a closing parenthesis. 
+
+```
+print("hello, world"
+
+```
+
 ## VS Code
+
+VS Code is a Integrated Development Enviorment. It's purpose is to allow you to write code. You can use the terminal and git from within VS Code.
 
 ## Return Values and Variables
 
