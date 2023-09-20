@@ -124,7 +124,7 @@ hello,  Keenan
 
 ```
 
-You can concatenation a str (string) with a + sign. 
+You can concatenation a str (string) with a + sign. The plus sign is not used strictly used for math in programming. You also use the plus some to assign a variable.
 
 Are strings are characters and not numbers. (Words)
 
