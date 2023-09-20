@@ -127,6 +127,7 @@ hello,  Keenan
 You can concatenation a str (string) with a + sign. 
 
 Are strings are characters and not numbers. (Words)
+
 ```
 # Ask user for their name
 name = input("What's your name? ")
