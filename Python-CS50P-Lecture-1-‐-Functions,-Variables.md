@@ -73,6 +73,22 @@ Keenan
 
 ## Comments and Pseudocode
 
+The Hash # symbol is used in Python to write notes. The computer will ignore these characters and you can explain your code.
+
+Pseudocode is a way to create a outline for creating projects. It's a good idea to comment your code every one or few lines. Other languages besides python also have comments. It breaks a bigger problem down into smaller tasks to complete.
+
+```
+
+# Ask user for their name 
+name = input ("What's your name? ")
+
+# Say hello to user
+print("hello,")
+print(name)
+
+```
+
+
 ## Multiple Function Arguments
 
 ## Named Parameters
