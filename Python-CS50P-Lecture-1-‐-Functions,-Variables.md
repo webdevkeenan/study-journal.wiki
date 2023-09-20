@@ -104,9 +104,39 @@ I am also a multi-line comment
 That will not interfere with your code.
 '''
 
-```
+
 
 ## Multiple Function Arguments
+
+If you separate the inputs of a function with a comma you can pass in several arguments.
+
+```
+# Ask user for their name
+name = input("What's your name? ")
+
+(Enter Keenan)
+
+# Say hello to user
+print("hello, " + name)
+
+Output: 
+hello,  Keenan
+
+```
+
+You can concatenation a str (string) with a + sign. 
+
+Are strings are characters and not numbers. (Words)
+```
+# Ask user for their name
+name = input("What's your name? ")
+
+# Say hello to user
+print("hello, " + name)
+
+```
+
+When you pass multiple arguments to print, it automatically inserts a space for you.
 
 ## Named Parameters
 
