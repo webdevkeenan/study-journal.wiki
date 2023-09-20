@@ -88,7 +88,8 @@ print(name)
 
 ```
 
-To create multi-line comments you can use 3 double line quotation marks above and below your code.
+To create multi-line comments you can use 3 double line quotation marks above and below your code. You can also use single quotes as well:
+
 
 ```
 """
@@ -97,6 +98,12 @@ I am a multi-line comment.
 I will not interfere with your program.
 
 """
+
+'''
+I am also a multi-line comment
+That will not interfere with your code.
+'''
+
 ```
 
 ## Multiple Function Arguments
