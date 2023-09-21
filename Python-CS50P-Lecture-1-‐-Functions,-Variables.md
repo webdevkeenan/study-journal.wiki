@@ -124,7 +124,7 @@ hello,  Keenan
 
 ```
 
-You can concatenation a str (string) with a + sign. The plus sign is not used strictly used for math in programming. You also use the plus some to assign a variable.
+You can concatenate str (string) with a + sign. The plus sign is not used strictly used for math in programming. You also use the plus some to assign a variable. Concatenation means "join together". Join the data on the left and right. 
 
 Are strings are characters and not numbers. (Words)
 
@@ -137,9 +137,16 @@ print("hello, " + name)
 
 ```
 
-When you pass multiple arguments to print, it automatically inserts a space for you.
+When you pass multiple arguments to print, it automatically inserts a space for you. We can solve this by adding a 2nd print function.
+
+```
+print("hello, ")
+print(name)
+```
 
 ## Named Parameters
+
+
 
 ## Escaping Characters
 
