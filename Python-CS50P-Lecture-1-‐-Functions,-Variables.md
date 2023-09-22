@@ -146,11 +146,57 @@ print(name)
 
 ## Named Parameters
 
+A computer language's support for function calls to clearly associate each with a given parameter within the function call. Ex: SEP="" (Separtor), or END="" for the line ending.
 
+Positional Parameters. (1 , 2) The order of how parameters are used in a function.
+
+
+
+```
+# Ask user for their name
+name = input("What's your name? ")
+
+# Say hello to user
+print("hello, ", end="")
+print(name)
+
+Output
+
+```
 
 ## Escaping Characters
+What If you want to print a quote? ("With a string") 
+Use single quotes on the outside.
+
+```
+# Say hello to user
+print('"hello, "friend"')
+
+```
+
+You can also use a back slash as an escape character. \
+
+```
+# Say hello to user
+print("hello, \"friend\"")
+
+Output: hello, "friend"
+
+```
 
 ## F-strings
+
+A new feature of Python that tells Python to format stuff in a string in a special way.
+
+```
+# Ask user for their name
+name = input("What's your name? ")
+
+# Say hello to user
+print(f"hello, {name}")
+
+
+```
 
 ## String-Methods
 
