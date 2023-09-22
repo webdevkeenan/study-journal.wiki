@@ -160,7 +160,8 @@ name = input("What's your name? ")
 print("hello, ", end="")
 print(name)
 
-Output
+Output:
+hello, (data in variable name)
 
 ```
 
