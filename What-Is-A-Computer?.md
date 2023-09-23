@@ -67,7 +67,8 @@ USB Sticks are made up of flash memory. SSD (Solid state drives.) are mostly mad
 
 # Funneling 
 
-Transferring data from memory to the CPU for use. (Applications) > Secondary Memory (Hard disk) > Primary Memory (Ram) > CPU.
+Transferring data from memory to the CPU for use. 
+(Applications) > Secondary Memory (Hard disk) > Primary Memory (Ram) > CPU.
 
 
 <img width="108" alt="funnel-720866931" src="https://github.com/webdevkeenan/study-journal/assets/42125735/8faaf884-31c5-46f5-a3aa-da40b0194410">
@@ -76,7 +77,7 @@ Transferring data from memory to the CPU for use. (Applications) > Secondary Mem
 
 # Display Connectors 
 
-Display connects are most commonly the "tv" you use to view what is going on with your computer. A computer monitor.
+Display connectors are most commonly the "tv" you use to view what is going on with your computer. A computer monitor.
 
 ![amy-hirschi-dVMWZDpCUlo-unsplash](https://github.com/webdevkeenan/study-journal/assets/42125735/3382c177-075e-4666-832b-aadc88e694d7)
 
