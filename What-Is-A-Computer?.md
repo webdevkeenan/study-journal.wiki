@@ -39,7 +39,7 @@ Lower case and upper case are recognized by the computer as different characters
 
 8 bits refer to bytes. A byte allows the computer to count higher.
 
-01001000 01001001 = 72 & 128 HI
+01001000 01001001 = 72 & 128 = HI
 
 # CPU 
 
