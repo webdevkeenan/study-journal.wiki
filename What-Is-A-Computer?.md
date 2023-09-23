@@ -37,9 +37,18 @@ Lower case and upper case are recognized by the computer as different characters
 
 # HI
 
-8 bits refer to bytes. A byte allows the computer to count higher.
+8 bits refer to bytes. A byte allows the computer to count higher. The example below demonstrates how a computer would recognize the word "HI".
 
-01001000 01001001 = 72 & 128 = HI
+01001000 01001001 
+
+or
+
+64 + 8    64 + 9
+
+= 72 & 73 = HI
+
+![pexels-kevin-malik-9017641](https://github.com/webdevkeenan/study-journal/assets/42125735/2b49c340-f8ec-46b4-975a-7a5fde97366c)
+
 
 # CPU 
 
