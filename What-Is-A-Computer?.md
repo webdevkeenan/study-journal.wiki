@@ -67,7 +67,12 @@ USB Sticks are made up of flash memory. SSD (Solid state drives.) are mostly mad
 
 # Funneling 
 
-Transferring data from memory to the CPU for use.
+Transferring data from memory to the CPU for use. (Applications) > Secondary Memory (Hard disk) > Primary Memory (Ram) > CPU.
+
+
+<img width="108" alt="funnel-720866931" src="https://github.com/webdevkeenan/study-journal/assets/42125735/8faaf884-31c5-46f5-a3aa-da40b0194410">
+
+
 
 # Display Connectors 
 
