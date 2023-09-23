@@ -35,7 +35,11 @@ Lower case and upper case are recognized by the computer as different characters
 
 ![asciifull](https://github.com/webdevkeenan/study-journal/assets/42125735/abfe4461-7845-4086-8a41-ff83abcae5c8)
 
+# HI
 
+8 bits refer to bytes. A byte allows the computer to count higher.
+
+01001000 01001001 = 72 & 128 HI
 
 # CPU 
 
