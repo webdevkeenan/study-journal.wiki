@@ -5,7 +5,7 @@ True or False. Yes or No. This is how a computer reads everything. The number be
 
 001
 
-In arithmetic the right most column is the 1's place. (3) the middle is the 10's place. (2) and the first is the 100's place. (1)
+In arithmetic we commonly use base-10. To count. (Powers of 10) The right most column is the 1's place. (3) the middle is the 10's place. (2) and the first is the 100's place. (1)
 
 100 x 10 x 1
 
