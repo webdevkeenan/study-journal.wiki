@@ -11,7 +11,7 @@ In arithmetic the right most column is the 1's place. (3) the middle is the 10's
 
 1 2 3
 
-100 x 1 + 10 x 2 + 1 x 3 
+100 x 1 + 10 x 2 + 1 x 3 = 123
 
 In a similar way the computer process information with 0s and 1s exactly the same way. Except of using powers of 10 we are using powers of 2.
 
