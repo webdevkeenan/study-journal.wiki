@@ -267,10 +267,71 @@ $ python hello.py
 What's your name?        keenan
 
 Output: 
-hello, Keenan
+hello, Keenan  
 
 
 
+
+```
+
+This method will only capitalize the first letter of the first word. If we want to capitalize the first letter of each word. We can use the "title" method to correct this issue.
+
+```
+
+# Ask user for their name
+name = input("What's your name? "
+
+# Remove whitespace from str
+name = name.strip()
+
+# Capitalize name
+name = name.title()
+
+# Say hello to user 
+print(f"hello, {name}")
+
+Terminal: (Let's pretend one is here)
+
+$ python hello.py
+What's your name?        keenan
+
+Output: 
+hello, Keenan Speaks
+
+
+
+
+```
+We can also chain methods/functions.
+
+```
+
+# Ask user for their name
+name = input("What's your name? "
+
+# Remove whitespace from str and capitalize user's name.
+name = name.strip().title()
+
+# Say hello to user 
+print(f"hello, {name}")
+
+Terminal: (Let's pretend one is here)
+
+$ python hello.py
+What's your name?        keenan
+
+Output: 
+hello, Keenan Speaks 
+
+```
+It's best not to do it this way but we can also chain methods in the first line of this example to shorten the code. When we have fewer lines of code we have fewer opportunities for mistakes.
+
+```
+# Ask user for their name
+name = input(What's your name? ").strip().title()
+
+# say hello to user
+print(f"hello, {name}")
 
 ```
 
