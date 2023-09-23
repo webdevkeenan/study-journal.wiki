@@ -201,6 +201,79 @@ print(f"hello, {name}")
 
 ## String-Methods
 
+docs.python.org/3/library/stdtypes.html#string-methods
+
+What can we do if the user does not cooperate with the input?
+
+```
+# Ask user for their name
+name = input("What's your name? "
+
+# Say hello to user 
+print(f"hello, {name}")
+
+Terminal: (Let's pretend one is here)
+
+$ python hello.py
+What's your name?        Keenan
+
+Output: 
+hello,       Keenan
+
+```
+
+We can use a string method to fix this problem. String Methods are functions. Research on Python.org to find the method that will solve your problem.
+
+```
+
+# Ask user for their name
+name = input("What's your name? "
+
+# Remove whitespace from str
+name = name.strip()
+
+# Say hello to user 
+print(f"hello, {name}")
+
+Terminal: (Let's pretend one is here)
+
+$ python hello.py
+What's your name?        Keenan
+
+Output: 
+hello, Keenan
+
+
+```
+We can also capitalize the input automatically. 
+
+```
+
+# Ask user for their name
+name = input("What's your name? "
+
+# Remove whitespace from str
+name = name.strip()
+
+# Capitalize name
+name = name.capitalize()
+
+# Say hello to user 
+print(f"hello, {name}")
+
+Terminal: (Let's pretend one is here)
+
+$ python hello.py
+What's your name?        keenan
+
+Output: 
+hello, Keenan
+
+
+
+
+```
+
 ## Style
 
 ## Split
