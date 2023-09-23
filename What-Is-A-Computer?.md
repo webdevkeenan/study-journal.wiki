@@ -41,6 +41,8 @@ American Standard Code For Information Interchange. ACSII is 128 characters. It 
 
 An integrated chip that connects most or all of the circuits of a chip through the motherboard.
 
+![system-on-chip-software](https://github.com/webdevkeenan/study-journal/assets/42125735/ee926f91-ac71-44fe-aedc-1cd13e7cf97d)
+
 # RAM
 
 Random Access memory. The main memory of the computer that stores the applications you run while the computer is on. It passes this information to the CPU. When you turn off the computer then you lose all of the data in the ram.
