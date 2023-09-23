@@ -1,9 +1,27 @@
 
 # Binary
 
-True or False. Yes or No. This is how a computer reads everything. The number below is "3" to a computer.
+True or False. Yes or No. This is how a computer reads everything. The number below is "1" to a computer.
 
 001
+
+In arithmetic the right most column is the 1's place. (3) the middle is the 10's place. (2) and the first is the 100's place. (1)
+
+100 x 10 x 1
+
+1 2 3
+
+100 x 1 + 10 x 2 + 1 x 3 
+
+In a similar way the computer process information with 0s and 1s exactly the same way. Except of using powers of 10 we are using powers of 2.
+
+8, 4, 2, 1
+
+001
+
+or 
+
+0 x 4 + 0 x 2 + 1 = 1
 
 
 
