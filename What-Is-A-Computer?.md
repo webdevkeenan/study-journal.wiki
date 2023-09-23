@@ -93,6 +93,9 @@ Bluetooth and Wifi. Bluetooth connects devices to each other and Wifi connects y
 
 You use an operating system to run programs on your computer. Most commonly through the GUI (Graphical User Interface) But also through the CLI. (Command Line Interface). There are many operating systems. Microsoft, Linux, and Mac. Linux has PLENTY of different distros. Ubuntu, Pop OS, Kali Linux (Whoop whoop that's the sound of the police!) Kali Linux is designed for hacking. You really don't want to use Kali Linux. Seriously "FBI. Open Up!"
 
+![149494465568b3B1E9L89o48pEv0rK2](https://github.com/webdevkeenan/study-journal/assets/42125735/3c11c37c-5294-4953-a09b-08e57f9ff87e)
+
+
 ![Screenshot from 2023-09-17 08-38-08](https://github.com/webdevkeenan/study-journal/assets/42125735/799fdbe1-7060-4318-b802-9744e5b57793)
 
 
