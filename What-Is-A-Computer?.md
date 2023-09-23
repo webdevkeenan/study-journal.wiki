@@ -31,7 +31,7 @@ American Standard Code For Information Interchange. ACSII is 128 characters. It 
 
 # CPU 
 
-"The Brain of the computer". It has memory on it. L1-L3 and it uses cores to make the computer "believe" it has more than one CPU running for better processing.
+"The Brain of the computer". It has memory on it. L1-L3 cache memory. When the CPU has multiple cores it makes the computer "believe" it has more than one CPU running for better processing.
 
 ![olivier-collet-JMwCe3w7qKk-unsplash](https://github.com/webdevkeenan/study-journal/assets/42125735/d9df11e3-5002-4111-b325-38a50ffa5453)
 
