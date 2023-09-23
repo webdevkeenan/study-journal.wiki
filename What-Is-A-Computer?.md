@@ -95,7 +95,9 @@ You use an operating system to run programs on your computer. Most commonly thro
 
 ![tenor-1938674699](https://github.com/webdevkeenan/study-journal/assets/42125735/822586a0-be6e-47e7-bf17-2b559afba8fd)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/loiYLXBeQfI?si=5HIqfvfcKaaUrfRI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+**Warning: Turn the volume on your device down. **
+
+https://youtu.be/loiYLXBeQfI?si=xvSoEG2hc-l_ng42
 
 Here is a screen shot of my PC Specifications and Operating System display in the command line.
 
