@@ -222,7 +222,7 @@ hello,       Keenan
 
 ```
 
-We can use a string method to fix this problem. String Methods are functions. Research on Python.org to find the method that will solve your problem.
+**We can use a string method to fix this problem. String Methods are functions. Research on Python.org to find the method that will solve your problem.**
 
 ```
 
@@ -274,7 +274,7 @@ hello, Keenan
 
 ```
 
-This method will only capitalize the first letter of the first word. If we want to capitalize the first letter of each word. We can use the "title" method to correct this issue.
+**This method will only capitalize the first letter of the first word. If we want to capitalize the first letter of each word. We can use the "title" method to correct this issue.**
 
 ```
 
@@ -302,7 +302,7 @@ hello, Keenan Speaks
 
 
 ```
-We can also chain methods/functions.
+**We can also chain methods/functions.**
 
 ```
 
@@ -351,7 +351,7 @@ print(f"hello, {name}")
 
 ## Division
 
-## Defining FUnctions
+## Defining Functions
 
 ## Scope
 
