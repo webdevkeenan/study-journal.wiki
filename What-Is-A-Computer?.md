@@ -27,7 +27,15 @@ or
 
 # ASCII
 
-American Standard Code For Information Interchange. ACSII is 128 characters. It uses binary to interpret characters. Unicode allows for far more characters to accommodate different languages besides American English.
+American Standard Code For Information Interchange. ACSII is 128 characters. It uses binary to interpret characters.  Unicode allows for far more characters to accommodate different languages besides American English. 
+
+Example: Based on the Ascii tablet below the decimal number 64 represents the @ symbol. 70 = F
+
+Lower case and upper case are recognized by the computer as different characters.
+
+![asciifull](https://github.com/webdevkeenan/study-journal/assets/42125735/abfe4461-7845-4086-8a41-ff83abcae5c8)
+
+
 
 # CPU 
 
