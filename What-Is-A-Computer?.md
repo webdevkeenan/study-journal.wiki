@@ -1,7 +1,7 @@
 
 # Binary
 
-True or False. Yes or No. This is how a computer reads everything. The number below is "1" to a computer.
+True or False. Yes or No. On or off. This is how a computer reads everything. A computer contains many transistors that turn on and off to pass information to it. The example below is how a computer recognizes the number "1".
 
 001
 
