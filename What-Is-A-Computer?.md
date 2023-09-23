@@ -57,7 +57,11 @@ or
 
 ![olivier-collet-JMwCe3w7qKk-unsplash](https://github.com/webdevkeenan/study-journal/assets/42125735/d9df11e3-5002-4111-b325-38a50ffa5453)
 
+## Hyper threading
 
+Hyper threading allows a CPU to "believe" it has multiple cores/processors and more computational power than it actually has to take advantage of down time to run multiple programs or tasks simultaneously.
+
+![what+is+hyperthreading-3494309105](https://github.com/webdevkeenan/study-journal/assets/42125735/39c6c767-57a5-4f03-939b-ebfce1583b00)
 
 # Systems On A Chip
 
