@@ -97,6 +97,8 @@ You use an operating system to run programs on your computer. Most commonly thro
 
 **Warning: Turn the volume on your device down. **
 
+(Funny FBI Meme)
+
 https://youtu.be/loiYLXBeQfI?si=xvSoEG2hc-l_ng42
 
 Here is a screen shot of my PC Specifications and Operating System display in the command line.
