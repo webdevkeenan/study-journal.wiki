@@ -23,6 +23,7 @@ or
 
 0 x 4 + 0 x 2 + 1 = 1
 
+![arun-raj-G7u0eaCaeMk-unsplash](https://github.com/webdevkeenan/study-journal/assets/42125735/8ad1d4ea-a1ba-49e1-a77f-6307725ccf4d)
 
 
 # ASCII
