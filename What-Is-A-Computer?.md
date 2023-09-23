@@ -101,7 +101,7 @@ You use an operating system to run programs on your computer. Most commonly thro
 
 https://youtu.be/loiYLXBeQfI?si=xvSoEG2hc-l_ng42
 
-Here is a screen shot of my PC Specifications and Operating System displayed in the command line. I use Pop_OS! Linux. Linux is typically free. NEVER pay a distribution that is not free.
+Here is a screen shot of my PC Specifications and Operating System displayed in the command line. I use Pop_OS! Linux. Linux is typically free. The number of Free Linux distributions greatly exceeds the number of paid ones. NEVER use a distribution of Linux that is not free. 
 
 https://pop.system76.com/
 
