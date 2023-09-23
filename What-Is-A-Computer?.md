@@ -101,7 +101,9 @@ You use an operating system to run programs on your computer. Most commonly thro
 
 https://youtu.be/loiYLXBeQfI?si=xvSoEG2hc-l_ng42
 
-Here is a screen shot of my PC Specifications and Operating System displayed in the command line.
+Here is a screen shot of my PC Specifications and Operating System displayed in the command line. I use Pop_OS! Linux. Linux is typically free. NEVER pay a distribution that is not free.
+
+https://pop.system76.com/
 
 
 ![Screenshot from 2023-09-17 08-38-08](https://github.com/webdevkeenan/study-journal/assets/42125735/799fdbe1-7060-4318-b802-9744e5b57793)
