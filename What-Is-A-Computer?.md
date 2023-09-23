@@ -40,7 +40,7 @@ Secondary memory. You can turn off the computer and the data will still be there
 
 # Flash Memory
 
-USB and SSDs are mostly made up of flash memory. (Solid state drives.) Secondary Memory with no moving parts.
+USB Sticks are made up of flash memory. SSD (Solid state drives.) are mostly made up of flash memory. Flash memory is Secondary Memory with no moving parts.
 
 ![sara-kurfess-9Eid2zc_Veo-unsplash](https://github.com/webdevkeenan/study-journal/assets/42125735/f7a74602-9c66-4534-97b0-003e27fc3a89)
 
