@@ -789,7 +789,7 @@ x squared is 25
 ```
 
 
-### Bonus - How to Read The Python Docs
+### Bonus - The Python Docs
 
 + https://docs.python.org/3/
 + [Python Documentation - How to read the Python Docs](https://www.youtube.com/watch?v=vYuvEWiffts)
