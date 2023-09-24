@@ -376,7 +376,13 @@ Operators:
 
 % : Modulo Operator (Calculates the remainder. The remainder that is calculated is called the Modulus.)
 
-## Calulator.py (May remove)
+## Calulator.py 
+
+An interactive mode.  The python interpreter. Type Python or Python3 into the terminal (CLI)
+
+Represented by the >>> symbols.
+
+![Screenshot from 2023-09-24 13-56-23](https://github.com/webdevkeenan/study-journal/assets/42125735/8104b634-f7ea-4b90-8959-508f8b499420)
 
 ## Type Conversion
 
