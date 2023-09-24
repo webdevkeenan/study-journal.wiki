@@ -391,7 +391,11 @@ You can use Python as a fancy calculator.
 
 ![Screenshot from 2023-09-24 14-04-23](https://github.com/webdevkeenan/study-journal/assets/42125735/897b2790-6088-40a2-9e13-b8cabf2920a6)
 
-capitalization matters when using variables. 
+
+## Type Conversion
+
+capitalization matters when using variables. We can use Type conversion functions to change one form of data into another.
+
 Be careful because data is often seen as strings (str) when using variables. So when you do something like: 
 
 ```
@@ -422,7 +426,6 @@ Output: 17
 ```
 
 
-## Type Conversion
 
 ## Floating Point Values
 
