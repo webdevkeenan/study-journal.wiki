@@ -387,6 +387,10 @@ Represented by the >>> symbols. You can use this feature to return values withou
 
 ## Calulator.py 
 
+You can use Python as a fancy calculator.
+
+![Screenshot from 2023-09-24 14-04-23](https://github.com/webdevkeenan/study-journal/assets/42125735/897b2790-6088-40a2-9e13-b8cabf2920a6)
+
 ## Type Conversion
 
 ## Floating Point Values
