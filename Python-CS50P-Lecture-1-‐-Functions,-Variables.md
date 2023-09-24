@@ -618,6 +618,27 @@ print((z))
 
 ```
 
+And we can also use f-strings instead of the round function in this situation:
+
+```
+
+x = 2
+y = 3
+
+z = (x / y)
+
+print((f"{z:.2f}"))
+
+Output: 67
+
+
+```
+
+Again, look this cryptic crap up in the python docs to confirm.
+
+[https://docs.python.org/3/reference/lexical_analysis.html#f-strings](https://docs.python.org/3/reference/lexical_analysis.html#f-strings)
+
+
 ## Defining Functions
 
 ## Scope
