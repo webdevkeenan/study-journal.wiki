@@ -645,6 +645,47 @@ You can always use multiple ways to solve the same problem in programming.
 
 ## Defining Functions
 
+You can create custom functions. 
+```
+def
+```
+
+def is short for "define"
+Everything that is indented beneath define is going to be part of the function. 
+The purpose of using functions is that you can reuse code without having to write it multiple times.
+
+```
+def hello()
+   print("hello") 
+
+```
+
+You call functions with it's name.
+
+```
+def()
+   print("hello")
+
+**hello()**
+
+Output: hello
+
+```
+
+Input to a parameter is a "placeholder" that passes through input through to the function. In the example below the name variable is passed through by the word "to".
+
+```
+def hello(to):
+    print("hello,", to)
+
+name = input("What's your name ")
+hello(name)
+
+
+
+```
+
+
 ## Scope
 
 ## Return Values
