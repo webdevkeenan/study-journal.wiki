@@ -672,7 +672,7 @@ Output: hello
 
 ```
 
-Input to a parameter is a "placeholder" that passes through input through to the function. In the example below the name variable is passed through by the word "to".
+Input to a parameter is passes the data through to the function. In the example below the name variable is passed through ("copied") by the word "to".
 
 ```
 def hello(to):
@@ -681,10 +681,25 @@ def hello(to):
 name = input("What's your name ")
 hello(name)
 
+Output="hello, "
 
 
 ```
+You can create a variable within the input parameter. Functions will "print" code from top to bottom.
 
+```
+def hello(to="world"):
+    print("hello,", to)
+
+hello()
+name = input("What's your name ")
+hello(name)
+
+Output: hello, world.
+What's your name? Keenan
+hello, Keenan
+
+```
 
 ## Scope
 
