@@ -685,7 +685,9 @@ Output="hello, "
 
 
 ```
-You can create a variable within the input parameter. Functions will "print" code from top to bottom.
+You can create a variable within the input parameter. Functions will "print" code from top to bottom. 
+
+Functions can even be called in another file altogether.
 
 ```
 def hello(to="world"):
@@ -701,9 +703,76 @@ hello, Keenan
 
 ```
 
+You can "call" functions anywhere in the code as long as it is at the bottom from the code where you defined it.
+
+This is an example of what not to do:
+
+```
+hello()
+
+   def hello(to="world"):
+       print("hello,", to)
+
+Output: ERROR ''hello' is not defined.
+
+
+```
+
+You should define the top of 
+
+``` 
+def main():
+   name = input("What's your name? ")
+   hello()
+
+main()
+
+```
+
 ## Scope
 
+Scope refers to a variable in the context of which you defined it. There are global scopes and local scopes. Global Scopes can be used outside of a function and local scopes can only be used inside of the function. 
+
+Global scope (name variable can be used in both functions)
+
+```
+name = print("What's your name? ")
+
+
+def main():
+    hello(name)
+
+def hello(to="world"):
+    print("hello,", to)
+
+main()
+
+
+```
+local scope (name variable can only be used in the main function.)
+
+```
+
+
+def main():
+    hello(name)
+    name = print("What's your name? ")
+
+def hello(to="world"):
+    print("hello,", to)
+
+main()
+
+```
+
 ## Return Values
+
+Return is a keyword used to return a value explicitly yourself.
+
+```
+
+```
+
 
 ### Bonus - How to Read The Python Docs
 
