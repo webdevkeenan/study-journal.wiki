@@ -425,9 +425,24 @@ Output: 17
 
 ```
 
+**Don't forget that you can "Nest" Functions**
+
+```
+x = int(input("What's x? "))
+y = int(input("What's y? "))
+
+z = x + y
+
+print((z))
+
+
+```
+
 
 
 ## Floating Point Values
+
+
 
 ## Numeric Formatting
 
