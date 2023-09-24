@@ -590,6 +590,8 @@ What's y? 1
 
 ## Division
 
+There is no bound on how large an Integer can be but there is a bound on just how precise a floating point value can be.
+
 ```
 x = float(input("What's x? "))
 y = float(input("What's y? "))
@@ -601,10 +603,20 @@ print(z)
 Output: 
 What's x? 2
 What's y?
-0.66666666
+0.6666666666666666
+
 
 ```
+Let's not forget how we can round a number with ndigits (specify how many numbers after the decimal)
 
+```
+z = round(0.6666666666666666, 2)
+
+print((z))
+
+0.67
+
+```
 
 ## Defining Functions
 
