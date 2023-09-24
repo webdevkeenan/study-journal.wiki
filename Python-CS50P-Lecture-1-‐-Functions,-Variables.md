@@ -430,6 +430,7 @@ Output: 17
 **Don't forget that you can "Nest" Functions** 
 Meaning that the return value of the inner function becomes the input to the outer function. In the example below the input is passed to the int function and than converted. 
 
+
 ```
 x = int(input("What's x? "))
 y = int(input("What's y? "))
@@ -442,8 +443,18 @@ print((z))
 ```
 
 
+When you make code "smaller" and more succinct you have less room for mistakes. You don't want to write code that makes you "think" too much. The code below works but is a terrible way to write code because it is difficult to tell exactly what is going on.
+
+
+```
+print(int(input("What's x? ")) + int(input("What's y? "))
+
+```
+
 
 ## Floating Point Values
+
+
 
 
 
