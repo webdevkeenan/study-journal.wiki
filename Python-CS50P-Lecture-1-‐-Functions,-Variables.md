@@ -201,7 +201,7 @@ print(f"hello, {name}")
 
 ## String-Methods
 
-docs.python.org/3/library/stdtypes.html#string-methods
+[docs.python.org/3/library/stdtypes.html#string-methods](docs.python.org/3/library/stdtypes.html#string-methods)
 
 What can we do if the user does not cooperate with the input?
 
