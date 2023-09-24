@@ -425,6 +425,8 @@ Output: 17
 
 ```
 
+### Nested Functions
+
 **Don't forget that you can "Nest" Functions** 
 Meaning that the return value of the inner function becomes the input to the outer function. In the example below the input is passed to the int function and than converted. 
 
