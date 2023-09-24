@@ -324,7 +324,7 @@ Output:
 hello, Keenan Speaks 
 
 ```
-**We can also chain methods in the first line of this example to shorten the code. When we have fewer lines of code we have fewer opportunities for mistakes. But honestly it is up to personal preference. **
+**We can also chain methods in the first line of this example to shorten the code. When we have fewer lines of code we have fewer opportunities for mistakes. But honestly it is up to personal preference.**
 
 ```
 # Ask user for their name
