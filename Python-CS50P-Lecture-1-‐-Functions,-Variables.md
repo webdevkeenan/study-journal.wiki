@@ -366,15 +366,15 @@ int or Integers are whole numbers. Ex: -2 and 2 are integers.
 
 Operators: 
 
-+: Plus Operator
++ : Plus Operator
 
--: Minus Operator
+- : Minus Operator
 
-*: Multiplication Operator
+* : Multiplication Operator
 
-/: Division Operator 
+/ : Division Operator 
 
-%: Modulo Operator (The remainder that is calculated is called the Modulus.)
+% : Modulo Operator (Calculates the remainder. The remainder that is calculated is called the Modulus.)
 
 ## Calulator.py (May remove)
 
