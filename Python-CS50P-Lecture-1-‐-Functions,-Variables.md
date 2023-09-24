@@ -391,6 +391,36 @@ You can use Python as a fancy calculator.
 
 ![Screenshot from 2023-09-24 14-04-23](https://github.com/webdevkeenan/study-journal/assets/42125735/897b2790-6088-40a2-9e13-b8cabf2920a6)
 
+capitalization matters when using variables. 
+Be careful because data is often seen as strings (str) when using variables. So when you do something like: 
+
+```
+x = 8
+y = 9
+
+z = x + y
+
+print(z)
+
+Output: 89
+
+
+```
+
+You must use the int() function to ensure that numbers are actually numbers so that they can be calculated.
+
+```
+x = int(8)
+y = int(9)
+
+z = x + y
+
+print(z)
+
+Output: 17
+
+
+
 ## Type Conversion
 
 ## Floating Point Values
