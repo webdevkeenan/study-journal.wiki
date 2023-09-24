@@ -562,6 +562,30 @@ Are used to round to the floating point value to specify how many digits we want
 
 ## Numeric Formatting
 
+In the U.S. we format numbers using commas after every triple of digits. We use periods for decimal points. We can use the f-string to do that. We can use a colon after the variable within the brackets {}
+The number will be automatically formatted for you. 
+
+Look this crap up in the docs to confirm how it works before use! 
+
+[https://docs.python.org/3/reference/lexical_analysis.html#f-strings](https://docs.python.org/3/reference/lexical_analysis.html#f-strings)
+
+```
+
+x = float(input("What's x" ))
+y = float(input("What's y" ))
+
+z = round(x + y)
+
+print(f"{z:,}")
+
+Output = 
+What's x? 999
+What's y? 1
+1,000
+
+
+```
+
 ## Division
 
 ## Defining Functions
