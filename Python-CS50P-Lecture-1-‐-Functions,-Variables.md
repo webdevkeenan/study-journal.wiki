@@ -634,7 +634,9 @@ Output: 67
 
 ```
 
-Again, look this cryptic crap up in the python docs to confirm.
+You use the colon, a decimal point, and the number of decimal points you would like followed by "f" format floats using an f-string.
+
+Again, look this cryptic crap up in the python docs to confirm before using.
 
 [https://docs.python.org/3/reference/lexical_analysis.html#f-strings](https://docs.python.org/3/reference/lexical_analysis.html#f-strings)
 
