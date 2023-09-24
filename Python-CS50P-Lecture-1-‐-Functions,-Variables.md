@@ -640,6 +640,8 @@ Again, look this cryptic crap up in the python docs to confirm before using.
 
 [https://docs.python.org/3/reference/lexical_analysis.html#f-strings](https://docs.python.org/3/reference/lexical_analysis.html#f-strings)
 
+You can always use multiple ways to solve the same problem in programming. 
+
 
 ## Defining Functions
 
