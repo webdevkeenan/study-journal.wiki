@@ -394,7 +394,7 @@ You can use Python as a fancy calculator.
 
 ## Type Conversion
 
-capitalization matters when using variables. We can use Type conversion functions to change one form of data into another.
+Capitalization matters when using variables. We can use Type conversion functions to change one form of data into another.
 
 Be careful because data is often seen as strings (str) when using variables. So when you do something like: 
 
@@ -437,7 +437,7 @@ y = int(input("What's y? "))
 
 z = x + y
 
-print((z))
+print(z)
 
 
 ```
@@ -454,8 +454,57 @@ print(int(input("What's x? ")) + int(input("What's y? "))
 
 ## Floating Point Values
 
+A "float" is a number with a decimal point. We use the float() function to convert data into a decimal.
+
+```
+x = float(input("What's x? "))
+y = float(input("What's y? "))
+
+print(x + y)
+
+Output: 
+What's x? 1.2
+What's y? 3.4
+4.6
 
 
+```
+We can also round to the nearest integer.  We can use the round(number[, ndigits]) function to accomplish this.
+
+
+This is how the function looks in the python documentation: 
+
+```
+round(number[, ndigits])
+```
+
+round(number[, ndigits]) is a built in function. 
+Not only are we given the name of the function but it's available parameters.
+
+If round(number[, ndigits="None"]) or if "ndigits" is omitted. The number entered is rounded to the nearest integer.  
+
+
+*Note ignore the brackets when reading the documentation. It's a placeholder to help you understand how to use the parameters.
+
+This is an example of how it works with the python interpreter.
+
+```
+>>> round(6.7)
+>>> 7
+
+```
+*Note remember that you don't have to use print with the interpreter and sometimes you shouldn't. Like when calculating numbers.
+
+Here's an example When using python from the file. (hello.py)
+Here we use the print function. You can also use None to represent the Ndigit and round to the nearest integer. Remember to capitalize the first letter of "None"
+
+
+```
+print(round(2.5, None))
+
+Output: 3
+
+```
 
 
 ## Numeric Formatting
