@@ -513,6 +513,44 @@ Output: 3
 
 ```
 
+You can also calculate the rounded number of the calculation of floating point values. 
+
+```
+x = float(input("What's x" ))
+y = float(input("What's y" ))
+
+z = round(x + y)
+
+print(z)
+
+Output = 
+What's x? 1.2
+What's y? 3.4
+5
+
+
+```
+
+This program still works whether or not we use an integer and the round function.
+
+```
+x = float(input("What's x" ))
+y = float(input("What's y" ))
+
+z = round(x + y)
+
+print(z)
+
+Output = 
+What's x? 999
+What's y? 1
+1000
+
+
+
+```
+
+
 ### N-digits
 Are used to round to the floating point value to specify how many digits we want after the decimal.
 
