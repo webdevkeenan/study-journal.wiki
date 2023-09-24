@@ -337,9 +337,42 @@ print(f"hello, {name}")
 
 ## Style
 
+There is no right or wrong answer when coding. But one should try to make his/her code more readable for their self (when they comeback to the code months or even years later.) and other programmers. Although some companies may require everyone to adapt to their style. In short: **Always be able to explain your code.**
+
 ## Split
 
+The Split method splits a string into a list where each word is a list item:
+
+```
+# Ask user for their name
+name = input("What's your name? ").strip().title()
+
+# Split user's name into first name and last name.
+first, last = name.split(" ")
+
+# Say hello to user
+print(f"hello, {first}")
+
+```
+
+
+
+
 ## Integers and Operators
+
+int or Integers are whole numbers. Ex: -2 and 2 are integers.
+
+Operators: 
+
++: Plus Operator
+
+-: Minus Operator
+
+*: Multiplication Operator
+
+/: Division Operator 
+
+%: Modulo Operator (The remainder that is calculated is called the Modulus.)
 
 ## Calulator.py (May remove)
 
