@@ -484,7 +484,7 @@ Not only are we given the name of the function but it's available parameters.
 If round(number[, ndigits="None"]) or if "ndigits" is omitted. The number entered is rounded to the nearest integer.  
 
 
-*Note ignore the brackets when reading the documentation. It's a placeholder to help you understand how to use the parameters.
+
 
 This is an example of how it works with the python interpreter.
 
@@ -505,7 +505,22 @@ print(round(2.5, None))
 Output: 3
 
 ```
+*Note The [] brackets when reading the documentation are used to note an an option. The round option will work without it.
 
+```
+>>> round(2.6)
+>>> 3
+
+```
+
+### N-digits
+Are used to round to the floating point value to specify how many digits we want after the decimal.
+
+```
+>>> round(150.555, 2)
+>>> 150.56
+
+```
 
 ## Numeric Formatting
 
