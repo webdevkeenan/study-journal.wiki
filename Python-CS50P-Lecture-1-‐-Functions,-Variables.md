@@ -353,10 +353,12 @@ first, last = name.split(" ")
 # Say hello to user
 print(f"hello, {first}")
 
+Output:
+hello, Keenan 
+
 ```
 
-
-
+The space (" ") within the split parameter/argument allows creates a "split" on that specific character. Think of it like a selector.
 
 ## Integers and Operators
 
