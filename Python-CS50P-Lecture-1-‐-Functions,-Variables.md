@@ -767,9 +767,24 @@ main()
 
 ## Return Values
 
-Return is a keyword used to return a value explicitly yourself.
+Return is a keyword used to return a value explicitly yourself. 
+
+*Note Always be careful how you indent when using functions.
 
 ```
+
+def main():
+    x = int(input("What's x? "))
+    print("x squared is", square(x))
+
+def square(n):
+        return n ** 2
+
+main()
+
+Output:
+What's x? 5
+x squared is 25
 
 ```
 
