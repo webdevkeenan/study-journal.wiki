@@ -13,9 +13,9 @@
 
 ## If 
 
-If statements are used to create a Boolean Expression. (True or False) Named after an english mathematician named George Boole. 
+If statements are used to create a Boolean Expression. (True or False) Named after an English mathematician named George Boole. 
 
-Parenthesis are not necessary when using If statements in python
+Parenthesis are not necessary when using If statements in python.
 
 ```
 x = int(input("What's x? "))
@@ -31,5 +31,7 @@ output: x is less than y
 
 
 ```
+
+You can use multiple if statements but it is better to use elif so that you do not have to repeat writing code.
 
 ## elif
