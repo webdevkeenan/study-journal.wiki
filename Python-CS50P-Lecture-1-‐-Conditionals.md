@@ -3,7 +3,7 @@
 # Conditionals 
 
 
-### Python Assignment Operators
+## Python Assignment Operators
 
 ```
 >  [Greater than]
