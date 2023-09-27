@@ -1,6 +1,8 @@
 
 # [Link to CS50P Lecture 0 Video](https://www.youtube.com/watch?v=JP7ITIXGpHk&list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V&index=2)
 
+# Functions, Variables
+
 ## Hello.Py
 
 Any file that you create with the extension "Py" is a Python file.
