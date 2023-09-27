@@ -24,7 +24,7 @@ y = int(input("What's y? "))
 What is x? 2
 What is y? 1
 
-**if** x < y:
+if x < y:
     print("x is less than y")
 
 output: x is less than y
