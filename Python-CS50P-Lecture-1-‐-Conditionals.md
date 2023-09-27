@@ -1,0 +1,29 @@
+#[Link To Video](https://www.youtube.com/watch?v=_b6NgY_pMdw&t=649s)
+
+## Conditionals 
+
+### Python Assignment Operators
+
+> [Greater than]
+>= [Greater or equal to]
+< [Less than]
+<= [less than or equal to]
+== [Equality]
+!= [Not Equal]
+
+# If statements
+
+```
+x = int(input("What's x? "))
+y = int(input("What's y? "))
+
+What is x? 2
+What is y? 1
+
+if x < y:
+    print("x is less than y")
+
+output: x is less than y
+
+
+```
