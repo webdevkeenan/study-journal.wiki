@@ -1,6 +1,7 @@
 # [Link To Video](https://www.youtube.com/watch?v=_b6NgY_pMdw&t=649s)
 
-### Conditionals 
+# Conditionals 
+
 
 ### Python Assignment Operators
 
@@ -14,6 +15,8 @@
 ## If 
 
 If statements are used to create a Boolean Expression. (True or False) Named after an English mathematician named George Boole. 
+
+![George_Boole_color](https://github.com/webdevkeenan/study-journal/assets/42125735/01660cb9-b4e0-4966-9db2-32acb7847c58)
 
 Parenthesis are not necessary when using If statements in python.
 
