@@ -1,4 +1,4 @@
-# [Link To Video](https://www.youtube.com/watch?v=_b6NgY_pMdw&t=649s)
+# [Link To CS50P - Conditionals Video](https://www.youtube.com/watch?v=_b6NgY_pMdw&t=649s)
 
 # Conditionals 
 
