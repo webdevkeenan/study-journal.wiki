@@ -5,12 +5,14 @@
 
 ### Python Assignment Operators
 
->[Greater than]
->=[Greater or equal to]
-<[Less than]
-<=[less than or equal to]
-==[Equality]
-!=[Not Equal]
+```
+> [Greater than]
+>= [Greater or equal to]
+< [Less than]
+<= [less than or equal to]
+== [Equality]
+!= [Not Equal]
+```
 
 ## If 
 
