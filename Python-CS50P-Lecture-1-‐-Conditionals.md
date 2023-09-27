@@ -38,3 +38,31 @@ output: x is less than y
 You can use multiple if statements but it is better to use elif so that you do not have to repeat writing code.
 
 ## elif
+
+Otherwise known as "Else If". This keyword allows us to ask a question that takes into account whether the previous question had a true or false answer to ask fewer questions once we get back a true answer..
+
+```
+x = int(input("What's x? "))
+y = int(input("What's y? "))
+
+if x < y: 
+    print("x is less than y")
+elif x > y:
+    print("x is greater than y")
+elif x == y:
+    print("x is equal to y")
+
+
+```
+
+elif is especially important for writing better code in larger programs.
+
+## else
+
+We don't need to provide an answer to the final statement because logically if each previous condition (if/elif) = false. than the final statement will be true.
+
+```
+
+
+
+```
