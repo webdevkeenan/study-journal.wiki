@@ -11,7 +11,9 @@
 == [Equality]
 != [Not Equal]
 
-# If statements are used to create a Boolean Expression. (True or False) Named after an english mathematician named George Boole. 
+# If 
+
+If statements are used to create a Boolean Expression. (True or False) Named after an english mathematician named George Boole. 
 
 Parenthesis are not necessary when using If statements in python
 
