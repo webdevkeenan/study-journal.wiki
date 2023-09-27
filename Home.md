@@ -15,4 +15,4 @@ To Record What I learn to reinforce techniques and create a resource for me to r
 
 + ### [CSS GRID](https://github.com/webdevkeenan/study-journal/wiki/CSS-Grid) **[Complete]**
 + ### [Python CS50P Lecture 1](https://github.com/webdevkeenan/study-journal/wiki/Python-CS50P-Lecture-1-%E2%80%90-Functions,-Variables) ***[Complete]***
-+ ### [Python CS50P Lecture 2](https://github.com/webdevkeenan/study-journal/wiki/Python-CS50P-Lecture-1-%E2%80%90-Conditionals)
++ ### [Python CS50P Lecture 2](https://github.com/webdevkeenan/study-journal/wiki/Python-CS50P-Lecture-1-%E2%80%90-Conditionals) ***[In Progress]***
