@@ -11,7 +11,7 @@
 == [Equality]
 != [Not Equal]
 
-# If 
+## If 
 
 If statements are used to create a Boolean Expression. (True or False) Named after an english mathematician named George Boole. 
 
@@ -32,4 +32,4 @@ output: x is less than y
 
 ```
 
-# elif
+## elif
