@@ -302,7 +302,7 @@ main()
 
 ## match 
 
-match is similar to switch switch statements. This is a great way to make if/else statements clearer to understand. (Well, at least in my opinion)
+match is similar to switch switch statements. It uses the case keyword. This is a great way to make if/else statements clearer to understand. (Well, at least in my opinion)
 
 IF/ELIF
 
@@ -339,3 +339,37 @@ else:
 
 
 ```
+MATCH
+
+You use case_: as an else statement when using match.
+
+```
+name = input("What's your name? ")
+
+match name:
+    case "Harry":
+        print("Gryffindor")
+    case "Hermione":
+        print("Gryffindor")
+    case "Ron":
+        print("Gryffindor")
+    case "Draco"
+        print("Slytherin")
+    case _:
+        print("Who?")
+
+```
+Additionally you can use | as an or statement when using match.
+
+```
+name = input("What's your name? ")
+
+match name:
+    case "Harry" | "Hermione" | "Ron" :
+        print("Gryffindor")
+    case "Draco"
+        print("Slytherin")
+    case _:
+        print("Who?")
+```
+
