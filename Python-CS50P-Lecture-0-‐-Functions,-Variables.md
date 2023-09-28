@@ -229,7 +229,7 @@ hello,       Keenan
 ```
 
 # Ask user for their name
-name = input("What's your name? "
+name = input("What's your name? ")
 
 # Remove whitespace from str
 name = name.strip()
@@ -252,7 +252,7 @@ We can also capitalize the input automatically.
 ```
 
 # Ask user for their name
-name = input("What's your name? "
+name = input("What's your name? ")
 
 # Remove whitespace from str
 name = name.strip()
