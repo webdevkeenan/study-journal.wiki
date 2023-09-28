@@ -367,7 +367,7 @@ The space (" ") within the split parameter/argument allows creates a "split" on 
 int or Integers are whole numbers. Ex: -2 and 2 are integers.
 
 Operators: 
-
+```
 + : Plus Operator
 
 - : Minus Operator
@@ -377,7 +377,7 @@ Operators:
 / : Division Operator 
 
 % : Modulo Operator (Calculates the remainder. The remainder that is calculated is called the Modulus.)
-
+```
 ### The python interpreter.
 
 An interactive mode. Type Python or Python3 into the terminal (CLI)
