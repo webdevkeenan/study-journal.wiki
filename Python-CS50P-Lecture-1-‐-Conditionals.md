@@ -227,3 +227,34 @@ Grade: F
 The Modulo Operator is used to calculate the "modulus". Otherwise known as the remainder of division. 
 The % symbol is used as the modulo operator in programming.
 
+```
+if x % 2 == 0:
+    print("Even")
+else: 
+    print("Odd")
+
+```
+
+We can use a function to apply this reuse the code above throughout the program.
+
+## Boolean
+
+A bool must be true or false. This is very important to learn in functions. [True] and [False] are keywords.
+
+```
+def main():
+    x = int(input("What's x "))
+    y = int(input("What's y "))
+    if is_even(x):
+        print("Even")
+    else: 
+        print("Odd")
+ 
+def is_even(n):
+    if n % 2 == 0:
+        return: True
+    
+  
+main()
+
+```
