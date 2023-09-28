@@ -79,3 +79,29 @@ else:
 ```
 
 ## or
+
+Gives you the option to create a boolean expression between 2 statements. (This will help you write even less code.)
+
+```
+x = int(input("What's x? "))
+y = int(input("What's y? "))
+
+if x < y or x > y: 
+    print("x is not equal to y")
+else:
+    print("x is = to y")
+
+
+
+```
+
+Alternatively you could use:
+
+x = int(input("What's x? "))
+y = int(input("what's y? "))
+
+if x != y:
+    print("x is not equal to y")
+
+```
+
