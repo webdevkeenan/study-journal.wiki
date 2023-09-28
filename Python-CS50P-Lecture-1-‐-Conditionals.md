@@ -122,7 +122,7 @@ elif score >= 70 and score < 80:
     print("Grade: C")
 elif score >= 60 and score < 70
     print("Grade: D")
- else: 
+else: 
     print("Grade: F")
 
 
@@ -143,7 +143,7 @@ elif score <= 70 and score < 80:
     print("Grade: C")
 elif score <= 60 and score < 70
     print("Grade: D")
- else: 
+else: 
     print("Grade: F")
 
 
@@ -170,3 +170,23 @@ elif score <= 60 score < 70
 
 
 ```
+There are multiple ways to solve the right problem. But it's best to keep your code succinct. 
+The example below the best way to tighten up the above code:
+
+```
+
+score = int(input("Score: "))
+
+if score <= 100:
+   print("Grade: A")
+elif score >= 90:
+   print("Grade: B")
+elif score >= 80:
+    print("Grade: C")
+elif score >= 70
+    print("Grade: D")
+else: 
+    print("Grade: F")
+
+```
+
