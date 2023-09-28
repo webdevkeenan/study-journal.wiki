@@ -261,7 +261,44 @@ main()
 
 ## Pythonic Expressions
 
+This relates to features that maybe only python has but not other languages. In the Python community of programs it is better to use Python exclusive features. In the example above (The Modulo Function) You can use Python to make the function more compact. You can write the def is_even(n) function to reduce the number of lines to 1 and make it even more readable.
+
+```
+def main():
+    x = int(input("What's x "))
+    y = int(input("What's y "))
+    if is_even(x):
+        print("Even")
+    else: 
+        print("Odd")
+ 
+def is_even(n):
+    return True if n % 2 == 0 else False
+    
+  
+main()
+
+```
+
+Another example of a Pythonic Expression using the code above:
+
+```
+def main():
+    x = int(input("What's x "))
+    y = int(input("What's y "))
+    if is_even(x):
+        print("Even")
+    else: 
+        print("Odd")
+ 
+def is_even(n):
+    return (n % 2 == 0)
+    
+  
+main()
 
 
+```
 
-## Match
+## Match 
+
