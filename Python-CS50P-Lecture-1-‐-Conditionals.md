@@ -57,7 +57,7 @@ elif x == y:
 
 ```
 
-elif is especially important for writing better code in larger programs.
+elif is especially important for writing better code in larger programs. You also make each statement mutually exclusive.
 
 ## else
 
@@ -194,7 +194,7 @@ else:
 
 Bugs are typically poorly written computer code..
 
-In the example below If you do not make each condition mutually exclusive than the program will return unintended results.
+In the example below If you do not make each condition mutually exclusive than the program will return unintended results. Logically everyone of these questions will be asked.
 
 ```
 score = int(input("Score: "))
