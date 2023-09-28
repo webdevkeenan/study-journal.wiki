@@ -190,3 +190,34 @@ else:
 
 ```
 
+## Bugs
+
+Bugs are typically poorly written computer code..
+
+In the example below If you do not make each condition mutually exclusive than the program will return unintended results.
+
+```
+score = int(input("Score: "))
+
+if score <= 100:
+   print("Grade: A")
+if score >= 90:
+   print("Grade: B")
+if score >= 80:
+    print("Grade: C")
+if score >= 70
+    print("Grade: D")
+if score >= 60: 
+    print("Grade: F")
+
+Score: 95
+Output: 
+Grade  A
+Grade: B
+Grade: C
+Grade: D
+Grade: F
+
+
+
+```
