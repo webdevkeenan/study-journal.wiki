@@ -221,3 +221,9 @@ Grade: F
 
 
 ```
+
+## Modulo 
+
+The Modulo Operator is used to calculate the "modulus". Otherwise known as the remainder of division. 
+The % symbol is used as the modulo operator in programming.
+
