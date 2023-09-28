@@ -302,3 +302,40 @@ main()
 
 ## match 
 
+match is similar to switch switch statements. This is a great way to make if/else statements clearer to understand. (Well, at least in my opinion)
+
+IF/ELIF
+
+```
+
+name = input("What's your name? ")
+
+if name == "Harry":
+    print("Gryffindor")
+elif name == "Hermione": 
+    print("Gryffindor")
+elif  == "Ron":
+    print("Gryffindor")
+elif name == "Draco"
+    print("Slytherin")
+else: 
+    print("Who?")
+
+
+```
+
+OR
+
+```
+
+name = input("What's your name? ")
+
+if name == "Harry" or name == elif name == "Hermione" or name == ""Ron": 
+    print("Gryffindor")
+elif name == "Draco"
+    print("Slytherin")
+else: 
+    print("Who?")
+
+
+```
