@@ -1,6 +1,6 @@
 # Link To CS50P - Conditionals Video
 
-https://www.youtube.com/watch?v=_b6NgY_pMdw&t=649s
+https://www.youtube.com/watch?v=_b6NgY_pMdw&list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V&index=4
 
 # Conditionals 
 
