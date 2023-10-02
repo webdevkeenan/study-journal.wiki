@@ -67,6 +67,12 @@ while i <= 4:
     print("meow")
     i = i + 1
 
+Terminal Output:
+meow
+meow
+meow
+meow
+
 ```
 
 ## for 
