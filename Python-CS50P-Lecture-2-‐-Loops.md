@@ -6,9 +6,9 @@ https://www.youtube.com/watch?v=-7xg8pGcP6w&list=PLhQjrBD2T3817j24-GogXmWqO5Q5vY
 
 ### Loops
 
-### Cat.py
+#### Cat.py
 
-#### while
+### while
 
 ### for 
 
