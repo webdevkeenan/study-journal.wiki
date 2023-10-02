@@ -62,7 +62,7 @@ It's also possible to reverse your code to count up instead of counting down.
 
 ```
 
-i = 4
+i = 1
 while i <= 4:
     print("meow")
     i = i + 1
