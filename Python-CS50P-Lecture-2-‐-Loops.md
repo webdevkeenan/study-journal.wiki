@@ -4,22 +4,22 @@ https://www.youtube.com/watch?v=-7xg8pGcP6w&list=PLhQjrBD2T3817j24-GogXmWqO5Q5vY
 
 # Loops
 
-### Loops
 
-#### Cat.py
 
-### while
+### Cat.py
 
-### for 
+## while
 
-### Validating input
+## for 
 
-### Iteration With Lists
+## Validating input
 
-### len
+## Iteration With Lists
 
-### Dictionaries
+## len
 
-### Lists Of Dictionaries
+## Dictionaries
 
-### Nest Loops
+## Lists Of Dictionaries
+
+## Nest Loops
