@@ -10,10 +10,6 @@ Loops is an ability in Python (and a lot of other programming languages like Jav
 
 ### Cat.py
 
-
-
-## while
-
 You want to avoid having to write the same code over and over again.
 
 ```
@@ -24,6 +20,45 @@ print("meow")
 
 ```
 What If you wanted to print "meow" a 100 times? What happens If you want to change the output to "Woof"? You would have to replace print("meow") with print("Woof") 100 times. How do we avoid that?Y With loops.
+
+## while
+
+A keyword in Python that allows the programmer to express a loop. (Repeat tasks)
+While is a Boolean expression. It allows the program to check If the number of repeated tasks is true or false. Example: The programmer inputs the task to repeat 100 times. The while keyword will check If the number of tasks ran are 100. If it is <= 100. The while loop will return true. If it is > than 101. The while loop will return False and end.
+
+```
+i = 3
+while i != 0:
+    print("meow")
+    i = i -1
+
+Terminal Output:
+
+meow
+meow
+meow
+
+```
+To break down what this code means further with pseudocode"
+
+```
+# initialize a variable with the number of times that you would like to run a task.
+i = 3
+# Use the while keyword to run checks until i = 0.
+while i != 0:
+# run task
+    print("meow")
+# tell while keyword to check to check if i = 0. If false i will continue to subtract 1 until true.
+    i = i -1
+
+Terminal Output:
+
+meow
+meow
+meow
+
+```
+
 
 ## for 
 
