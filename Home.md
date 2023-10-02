@@ -16,5 +16,5 @@ To Record What I learn to reinforce techniques and create a resource for me to r
 + ### [CSS GRID](https://github.com/webdevkeenan/study-journal/wiki/CSS-Grid) **[Complete]**
 + ### [CS50P - Python]
   + ### [Python CS50P Lecture 0 - Function,Variables](https://github.com/webdevkeenan/study-journal/wiki/Python-CS50P-Lecture-0-%E2%80%90-Functions,-Variables) **[Complete]**
-  + ### [Python CS50P Lecture 1 - Condtionals](https://github.com/webdevkeenan/study-journal/wiki/Python-CS50P-Lecture-1-%E2%80%90-Conditionals) ***[Complete]***
-  + ### [Python CS50P Lecture 2 - Loops]
+  + ### [Python CS50P Lecture 1 - Condtionals](https://github.com/webdevkeenan/study-journal/wiki/Python-CS50P-Lecture-1-%E2%80%90-Conditionals) **[Complete]**
+  + ### [Python CS50P Lecture 2 - Loops]() **[In Progress]**
