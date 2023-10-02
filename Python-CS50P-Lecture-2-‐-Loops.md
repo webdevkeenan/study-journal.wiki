@@ -4,7 +4,7 @@ https://www.youtube.com/watch?v=-7xg8pGcP6w&list=PLhQjrBD2T3817j24-GogXmWqO5Q5vY
 
 # Loops
 
-Loops is an ability in Python (and a lot of other programming languages like Javascript) to do something over and over again.
+Loops is an ability in Python (and a lot of other programming languages like JavaScript) to do something over and over again.
 
 
 
@@ -39,7 +39,7 @@ meow
 meow
 
 ```
-To break down what this code means further with pseudocode"
+To break down what this code means further with pseudo code"
 
 ```
 # initialize a variable with the number of times that you would like to run a task.
@@ -106,6 +106,22 @@ while i < 4:
 
 Terminal Output:
 "meow"
+"meow"
+"meow"
+"meow"
+
+```
+
+It's possible to increment i by pushing the arithmetic and assignment operators together. ++ is not used with Python like it is in other programming languages. (JavaScript is an example.)
+
+```
+i = 0
+while i < 3:
+    print("meow")
+    i += 1
+
+
+Terminal Output:
 "meow"
 "meow"
 "meow"
