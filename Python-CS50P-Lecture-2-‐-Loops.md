@@ -6,9 +6,14 @@ https://www.youtube.com/watch?v=-7xg8pGcP6w&list=PLhQjrBD2T3817j24-GogXmWqO5Q5vY
 
 Loops is an ability in Python (and a lot of other programming languages like JavaScript) to do something over and over again.
 
+![Screenshot from 2023-10-02 18-28-27](https://github.com/webdevkeenan/study-journal/assets/42125735/9dc6ba74-afe2-43d3-940d-f26b350234b3)
 
 
 ### Cat.py
+
+
+![Screenshot from 2023-10-02 18-04-37](https://github.com/webdevkeenan/study-journal/assets/42125735/a754b1d7-0253-4330-8f69-5fd693a0b93b)
+
 
 You want to avoid having to write the same code over and over again.
 
