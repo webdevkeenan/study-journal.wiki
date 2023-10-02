@@ -75,6 +75,27 @@ meow
 
 ```
 
+Remember this:
+
+```
+# Initialize i variable as 1.
+i = 1
+# While i is less than or = to 4. 
+while i <= 4:
+# run task.
+    print("meow")
+# i on the right side will update the variable by 1 until i = 4. Than it will evaluate as true and stop.
+    i = i + 1
+
+Terminal Output:
+meow
+meow
+meow
+meow
+
+
+```
+
 ## for 
 
 ## Validating input
