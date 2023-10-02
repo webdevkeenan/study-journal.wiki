@@ -37,4 +37,4 @@ What If you wanted to print "meow" a 100 times? What happens If you want to chan
 
 ## Lists Of Dictionaries
 
-## Nest Loops
+## Nested Loops
