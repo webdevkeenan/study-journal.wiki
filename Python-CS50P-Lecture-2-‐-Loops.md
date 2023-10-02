@@ -81,11 +81,11 @@ Remember this:
 # Initialize i variable as 1.
 i = 1
 # While i is less than or = to 4. 
-while i <= 4:
+ while i <= 4:
 # run task.
-    print("meow")
+     print("meow")
 # i on the right side will update the variable by 1 until i = 4. Than it will evaluate as true and stop.
-    i = i + 1
+        i = i + 1
 
 Terminal Output:
 meow
@@ -93,6 +93,22 @@ meow
 meow
 meow
 
+
+```
+
+Programmers tend to count from 0. It is important to adopt this practice.  When starting from 0. You must update the assignment operator by removing the = sign. If you are counting down you would change the operating to greater than. (Along with subtracting 1 from i).
+
+```
+i = 0
+while i < 4:
+    print("meow")
+    i = i + 1
+
+Terminal Output:
+"meow"
+"meow"
+"meow"
+"meow"
 
 ```
 
