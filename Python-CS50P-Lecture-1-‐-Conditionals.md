@@ -34,8 +34,9 @@ What is y? 1
 if x < y:
     print("x is less than y")
 
+'''
 output: x is less than y
-
+'''
 
 ```
 
@@ -211,7 +212,7 @@ if score >= 70
     print("Grade: D")
 if score >= 60: 
     print("Grade: F")
-
+'''
 Score: 95
 Output: 
 Grade  A
@@ -219,7 +220,7 @@ Grade: B
 Grade: C
 Grade: D
 Grade: F
-
+'''
 
 
 ```
