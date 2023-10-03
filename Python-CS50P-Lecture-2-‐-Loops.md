@@ -221,6 +221,19 @@ This is cool and pythonic but less readable than using a for loop with the range
 
 ## Validating input
 
+When you want to get user input that matches a certain expectation you have (ex: when it's all positive or all negative.)
+
+In the example below the True keyword is used to validate the user input against the condition that is set. If the number that the user inputs is greater than 0 we can use the break keyword to end the program.
+
+```
+while True:
+    n = int(input("What's n? "))
+    if n > 0:
+        break
+ 
+
+```
+
 ## Iteration With Lists
 
 ## len
