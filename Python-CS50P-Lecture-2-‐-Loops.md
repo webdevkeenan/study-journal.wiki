@@ -144,6 +144,22 @@ while i < 3:
 
 ## for 
 
+A for loop simplifies a loop with a list.
+
+```
+for i in [0,1,2]:
+    print("meow")
+
+'''
+Terminal Output:
+meow
+meow
+meow
+
+'''
+
+```
+
 ## Validating input
 
 ## Iteration With Lists
