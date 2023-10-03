@@ -68,10 +68,12 @@ name = input("What's your name? ")
 print("hello,")
 print(name)
 
+'''
 Output:
 What's your name? Keenan
 hello,
 Keenan
+'''
 
 ```
 
@@ -123,8 +125,10 @@ name = input("What's your name? ")
 # Say hello to user
 print("hello, " + name)
 
+'''
 Output: 
 hello,  Keenan
+'''
 
 ```
 
@@ -164,8 +168,11 @@ name = input("What's your name? ")
 print("hello, ", end="")
 print(name)
 
+'''
 Output:
 hello, (data in variable name)
+'''
+
 
 ```
 
@@ -185,7 +192,9 @@ You can also use a back slash as an escape character. \
 # Say hello to user
 print("hello, \"friend\"")
 
+'''
 Output: hello, "friend"
+'''
 
 ```
 
@@ -221,8 +230,10 @@ Terminal: (Let's pretend one is here)
 $ python hello.py
 What's your name?        Keenan
 
+'''
 Output: 
 hello,       Keenan
+'''
 
 ```
 
@@ -244,9 +255,10 @@ Terminal: (Let's pretend one is here)
 $ python hello.py
 What's your name?        Keenan
 
+'''
 Output: 
 hello, Keenan
-
+'''
 
 ```
 We can also capitalize the input automatically. 
@@ -270,9 +282,10 @@ Terminal: (Let's pretend one is here)
 $ python hello.py
 What's your name?        keenan
 
+'''
 Output: 
 hello, Keenan  
-
+'''
 
 
 
@@ -299,10 +312,10 @@ Terminal: (Let's pretend one is here)
 $ python hello.py
 What's your name?        keenan
 
+'''
 Output: 
 hello, Keenan Speaks
-
-
+'''
 
 
 ```
@@ -324,8 +337,10 @@ Terminal: (Let's pretend one is here)
 $ python hello.py
 What's your name?        keenan
 
+'''
 Output: 
 hello, Keenan Speaks 
+'''
 
 ```
 **We can also chain methods in the first line of this example to shorten the code. When we have fewer lines of code we have fewer opportunities for mistakes. But honestly it is up to personal preference.**
@@ -357,8 +372,10 @@ first, last = name.split(" ")
 # Say hello to user
 print(f"hello, {first}")
 
+'''
 Output:
 hello, Keenan 
+'''
 
 ```
 
@@ -410,8 +427,9 @@ z = x + y
 
 print(z)
 
+'''
 Output: 89
-
+'''
 
 ```
 
@@ -425,7 +443,9 @@ z = x + y
 
 print(z)
 
+'''
 Output: 17
+'''
 
 ```
 
@@ -466,11 +486,12 @@ y = float(input("What's y? "))
 
 print(x + y)
 
+'''
 Output: 
 What's x? 1.2
 What's y? 3.4
 4.6
-
+'''
 
 ```
 We can also round to the nearest integer.  We can use the round(number[, ndigits]) function to accomplish this.
@@ -506,7 +527,9 @@ Here we use the print function. You can also use None to represent the Ndigit an
 ```
 print(round(2.5, None))
 
+'''
 Output: 3
+'''
 
 ```
 *Note The [] brackets when reading the documentation are used to note an an option. The round option will work without it.
@@ -527,11 +550,12 @@ z = round(x + y)
 
 print(z)
 
+'''
 Output = 
 What's x? 1.2
 What's y? 3.4
 5
-
+'''
 
 ```
 
@@ -545,11 +569,12 @@ z = round(x + y)
 
 print(z)
 
+'''
 Output = 
 What's x? 999
 What's y? 1
 1000
-
+'''
 
 
 ```
@@ -584,11 +609,12 @@ z = round(x + y)
 
 print(f"{z:,}")
 
+'''
 Output = 
 What's x? 999
 What's y? 1
 1,000
-
+'''
 
 ```
 
@@ -604,11 +630,12 @@ z = x / y
 
 print(z)
 
+'''
 Output: 
 What's x? 2
 What's y?
 0.6666666666666666
-
+'''
 
 ```
 Let's not forget how we can round a number with ndigits (specify how many numbers after the decimal)
@@ -633,8 +660,9 @@ z = (x / y)
 
 print((f"{z:.2f}"))
 
+'''
 Output: 67
-
+'''
 
 ```
 
@@ -672,7 +700,9 @@ def()
 
 **hello()**
 
+'''
 Output: hello
+'''
 
 ```
 
@@ -685,8 +715,9 @@ def hello(to):
 name = input("What's your name ")
 hello(name)
 
+'''
 Output="hello, "
-
+'''
 
 ```
 You can create a variable within the input parameter. Functions will "print" code from top to bottom. 
@@ -701,9 +732,11 @@ hello()
 name = input("What's your name ")
 hello(name)
 
+'''
 Output: hello, world.
 What's your name? Keenan
 hello, Keenan
+'''
 
 ```
 
@@ -717,8 +750,9 @@ hello()
    def hello(to="world"):
        print("hello,", to)
 
+'''
 Output: ERROR ''hello' is not defined.
-
+'''
 
 ```
 
@@ -786,9 +820,11 @@ def square(n):
 
 main()
 
+'''
 Output:
 What's x? 5
 x squared is 25
+'''
 
 ```
 
