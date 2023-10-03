@@ -55,12 +55,13 @@ while i != 0:
     print("meow")
 # tell while keyword to check to check if i = 0. If false i will continue to subtract 1 until true.
     i = i -1
+'''
+Terminal Output:
 
-# Terminal Output:
-
 meow
 meow
 meow
+'''
 
 ```
 It's also possible to reverse your code to count up instead of counting down.
@@ -72,11 +73,13 @@ while i <= 4:
     print("meow")
     i = i + 1
 
-# Terminal Output:
+'''
+Terminal Output:
 meow
 meow
 meow
 meow
+'''
 
 ```
 
@@ -92,12 +95,13 @@ i = 1
 # i on the right side will update the variable by 1 until i = 4. Than it will evaluate as true and stop.
         i = i + 1
 
-# Terminal Output:
+'''
+Terminal Output:
 meow
 meow
 meow
 meow
-
+'''
 
 ```
 
@@ -108,18 +112,20 @@ i = 0
 while i < 4:
     print("meow")
     i = i + 1
-
-# Terminal Output:
+'''
+Terminal Output:
 "meow"
 "meow"
 "meow"
 "meow"
+'''
 
 ```
 
 It's possible to increment i by pushing the arithmetic and assignment operators together. ++ is not used with Python like it is in other programming languages. (JavaScript is an example.)
 
 ```
+'''
 i = 0
 while i < 3:
     print("meow")
@@ -130,6 +136,7 @@ while i < 3:
 "meow"
 "meow"
 "meow"
+'''
 
 ```
 
