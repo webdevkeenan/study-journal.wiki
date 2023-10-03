@@ -124,7 +124,7 @@ Terminal Output:
 
 ```
 
-It's possible to increment i by pushing the arithmetic and assignment operators together. ++ is not used with Python like it is in other programming languages. (JavaScript is an example.)
+It's possible to increment i by pushing the arithmetic and assignment operators together. ++ is not used with Python like it is in other programming languages. (JavaScript is an example.) Implementing a program this way is the best way to do it. Because you are making the same mistake of having to type in the numbers. So why not just execute print("meow") 100 times?
 
 ```
 '''
@@ -159,6 +159,16 @@ meow
 '''
 
 ```
+
+Instead this is a more effective way to use for loops. By using the number of times that you would like to execute a task.
+
+```
+
+for i in [3]
+    print("meow")
+
+```
+
 
 ## Validating input
 
