@@ -37,11 +37,13 @@ while i != 0:
     print("meow")
     i = i -1
 
+'''
 Terminal Output:
 
 meow
 meow
 meow
+'''
 
 ```
 To break down what this code means further with pseudo code"
