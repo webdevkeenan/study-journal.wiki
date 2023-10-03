@@ -56,7 +56,7 @@ while i != 0:
 # tell while keyword to check to check if i = 0. If false i will continue to subtract 1 until true.
     i = i -1
 
-Terminal Output:
+# Terminal Output:
 
 meow
 meow
@@ -72,7 +72,7 @@ while i <= 4:
     print("meow")
     i = i + 1
 
-Terminal Output:
+# Terminal Output:
 meow
 meow
 meow
@@ -92,7 +92,7 @@ i = 1
 # i on the right side will update the variable by 1 until i = 4. Than it will evaluate as true and stop.
         i = i + 1
 
-Terminal Output:
+# Terminal Output:
 meow
 meow
 meow
@@ -109,7 +109,7 @@ while i < 4:
     print("meow")
     i = i + 1
 
-Terminal Output:
+# Terminal Output:
 "meow"
 "meow"
 "meow"
@@ -126,7 +126,7 @@ while i < 3:
     i += 1
 
 
-Terminal Output:
+# Terminal Output:
 "meow"
 "meow"
 "meow"
