@@ -240,7 +240,17 @@ for _ in range(n):
 
 ```
 
+Here's an example of creating a function to validate user input with loops:
 
+```
+
+def main():
+    meow(3)
+
+def meow(n):
+
+
+```
 
 ## Iteration With Lists
 
