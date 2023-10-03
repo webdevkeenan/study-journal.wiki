@@ -192,7 +192,7 @@ meowmeowmeow
 However this will result in unintended results. We can use a line break to create this. \n
 
 ```
-print("meow"\n * 3)
+print("meow\n" * 3)
 
 '''
 Terminal Output:
