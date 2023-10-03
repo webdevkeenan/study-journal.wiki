@@ -202,9 +202,22 @@ meow
 
 '''
 
-
 ```
 
+But this creates a blank line. We are finally at the correct method. We can use the end=" " parameter to avoid creating a new space.
+
+```
+print("meow\n" * 3, end=""
+
+'''
+Terminal Output: 
+meow
+meow
+meow
+'''
+
+```
+This is cool and pythonic but less readable than using a for loop with the range method.
 
 ## Validating input
 
