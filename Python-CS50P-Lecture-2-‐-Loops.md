@@ -225,14 +225,22 @@ When you want to get user input that matches a certain expectation you have (ex:
 
 In the example below the True keyword is used to validate the user input against the condition that is set. If the number that the user inputs is greater than 0 we can use the break keyword to end the program.
 
+We can also use for _ in range(n) to execute an action the number of times that the user would like.
+
 ```
 while True:
     n = int(input("What's n? "))
     if n > 0:
         break
+
+for _ in range(n):
+    print("meow")
+
  
 
 ```
+
+
 
 ## Iteration With Lists
 
