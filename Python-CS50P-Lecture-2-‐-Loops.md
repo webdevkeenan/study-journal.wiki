@@ -160,11 +160,11 @@ meow
 
 ```
 
-Instead this is a more effective way to use for loops. By using the number of times that you would like to execute a task.
+Instead this is a more effective way to use the range method. You use the number of values that you want within the parenthesis. Since you do not need to use a variable you can use for _ (underscore) in place of a variable. 
 
 ```
-
-for i in [3]
+# PLEASE DON'T EXECUTE ME IN THE TERMINAL. I AM JUST AN EXAMPLE.
+for _ in range(10000000):
     print("meow")
 
 '''
@@ -174,6 +174,34 @@ meow
 meow
 
 '''
+
+```
+You can take things a step further by  doing:
+
+```
+print("meow" * 3)
+
+'''
+Terminal Output: 
+meowmeowmeow
+
+'''
+
+```
+
+However this will result in unintended results. We can use a line break to create this. \n
+
+```
+print("meow"\n * 3)
+
+'''
+Terminal Output:
+meow
+meow
+meow
+
+'''
+
 
 ```
 
