@@ -167,6 +167,14 @@ Instead this is a more effective way to use for loops. By using the number of ti
 for i in [3]
     print("meow")
 
+'''
+Terminal Output: 
+meow
+meow
+meow
+
+'''
+
 ```
 
 
