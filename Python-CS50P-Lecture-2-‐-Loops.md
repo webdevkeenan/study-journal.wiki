@@ -267,6 +267,20 @@ main()
 
 ## Iteration With Lists
 
+
+![Screenshot from 2023-10-04 17-00-58](https://github.com/webdevkeenan/study-journal/assets/42125735/06dfe883-05af-43f2-a600-34fcd7d609f3)
+
+
+Lists can be used to store multiple values in 1 variable. Similar to an Array but also VERY different.
+The items in a list indexed starting with [0].
+
+```
+students = ["Hermione", "Harry", "Ron"]
+
+print(students[0])
+
+```
+
 ## len
 
 ## Dictionaries
