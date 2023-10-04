@@ -303,6 +303,8 @@ for student in students:
 
 ## len
 
+Also known as "length". We can use the length method to find out the length of a list.
+
 ## Dictionaries
 
 ## Lists Of Dictionaries
