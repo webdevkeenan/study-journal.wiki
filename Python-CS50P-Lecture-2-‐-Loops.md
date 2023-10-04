@@ -279,6 +279,26 @@ students = ["Hermione", "Harry", "Ron"]
 
 print(students[0])
 
+'''
+Terminal Output: 
+Hermione
+
+'''
+
+```
+
+We can also use a **for** loop to count from 0 to 1 to 2. You can also use python to iterate (repeat)
+Ex: We need to create a variable (that makes sense) to call all "students" within a list with the print function. You do not need to manually initialize the variable. Python will take care of it.
+
+```
+
+students = ["Hermione", "Harry", "Ron"]
+
+for student in students:
+    print(student)
+
+
+
 ```
 
 ## len
