@@ -291,19 +291,43 @@ We can also use a **for** loop to count from 0 to 1 to 2. You can also use pytho
 Ex: We need to create a variable (that makes sense) to call all "students" within a list with the print function. You do not need to manually initialize the variable. Python will take care of it.
 
 ```
-
+# Create a list.
 students = ["Hermione", "Harry", "Ron"]
+
+# Create a variable in a for loop. Student will be assigned to the first thing in the list ("Hermione") than it will be assigned to the 2nd thing in the list and the next time it will be assigned to the 3rd item in the list and so on.
 
 for student in students:
     print(student)
+'''
+Terminal Output: 
+Hermione
+Harry
+Ron
 
+'''
 
 
 ```
 
 ## len
 
-Also known as "length". We can use the length method to find out the length of a list.
+Also known as "length". We can use the length method to find out the length of a list. 
+We can use a for loop, the range method, and len method.
+
+```
+# create a list.
+
+superheroes = ["Batman", "Spider-Man", "The Punisher"]
+
+# We use the range method to return the number of items in a list. The lens method is used to automatically return (and count) the number of items in a list.
+
+for i in range(len(superheroes)):
+# determine the starting list item and start from the number you have entered. (i + 2 will start counting at 2. Probably not a good idea to do this.)
+    print(i + 1, superheroes[i])
+
+
+
+```
 
 ## Dictionaries
 
