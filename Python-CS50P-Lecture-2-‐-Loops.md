@@ -4,7 +4,7 @@ https://www.youtube.com/watch?v=-7xg8pGcP6w&list=PLhQjrBD2T3817j24-GogXmWqO5Q5vY
 
 # Loops
 
-Loops is an ability in Python (and a lot of other programming languages like JavaScript) to do something over and over again.
+Loops is an ability in Python (and a lot of other programming languages like JavaScript) to execute a task over and over again.
 
 ![Screenshot from 2023-10-02 18-28-27](https://github.com/webdevkeenan/study-journal/assets/42125735/9dc6ba74-afe2-43d3-940d-f26b350234b3)
 
