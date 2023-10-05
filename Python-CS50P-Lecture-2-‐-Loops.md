@@ -412,6 +412,66 @@ for student in students:
 
 '''
 
+
+```
+
+### Abstraction 
+
+Abstraction is the simplification of a more complicated idea. (We used this concept in scratch Keenan!)
+Here is an example of abstraction:
+
+```
+def main():
+    print_column(3)
+
+def print_column(height):
+    for _ in range(height):
+        print("#")
+
+
+main()
+
+'''
+
+Terminal Output:
+#
+#
+#
+
+
+'''
+
+
+
+
+```
+
+Here's another way to accomplish the same results with a line break and end=""
+
+```
+
+def main():
+    print_column(3)
+
+def print_column(height):
+    print("#\n" * height, end="")
+
+main()
+
+'''
+Terminal Output:
+#
+#
+#
+'''
+
 ```
 
 ## Nested Loops
+
+```
+
+
+
+
+```
