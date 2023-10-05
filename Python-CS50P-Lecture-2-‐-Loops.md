@@ -331,6 +331,35 @@ for i in range(len(superheroes)):
 
 ## Dictionaries
 
+Or dict. And this was pronounced exactly as I thought it would. Anyway A DICTionary is a data structure that allows you to associate one value with another. A key and A value. Words and definitions.
+
+![Screenshot from 2023-10-05 15-42-11](https://github.com/webdevkeenan/study-journal/assets/42125735/696630e7-f795-4f8f-8d88-ae44cbae22b3)
+
+Here are 2 readable ways to write dictionaries:
+
+```
+
+# Keys and values. Left and right.
+
+students = {"Hermione": "Gryffindor", "Harry": "Gryffindor", "Ron": "Gryffindor", "Draco": "Slytherin"}
+
+students = {
+    "Hermione": "Gryffindor", 
+    "Harry": "Gryffindor", 
+    "Ron": "Gryffindor", 
+    "Draco": "Slytherin",
+}
+
+print(students["Hermione"])
+
+'''
+Terminal Output: 
+Gryffindor
+'''
+
+```
+
+
 ## Lists Of Dictionaries
 
 ## Nested Loops
