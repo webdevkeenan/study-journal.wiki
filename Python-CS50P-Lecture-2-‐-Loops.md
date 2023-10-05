@@ -467,11 +467,111 @@ Terminal Output:
 
 ```
 
+Before we let this one go, here is yet another example but giving the output a horizontal row instead of a vertical one.
+
+```
+
+def main():
+    print_row(4)
+
+def print_row(width):
+    print("?" * width)
+
+main()
+
+'''
+Terminal Output:
+????
+
+'''
+
+```
+
 ## Nested Loops
+
+
+
+```
+
+def main():
+    print_square(3)
+
+def print_square(size):
+    # For each row in square
+    for i in range(size):
+
+        # For each brick in row
+        for j in range(size):
+
+            # Print brick
+            print("#", end="")
+
+# When you call print with no arguments all you get is a line break.
+        print()
+ 
+'''
+Terminal Output:
+###
+###
+###
+
+'''
+
 
 ```
 
 
+A less complicated way to perform this same loop is:
 
+```
+
+def main():
+    print_square(3)
+
+def print_square(size):
+    for i in range(size):
+            print("#" * size)
+
+   
+
+main()
+
+'''
+
+Terminal Output:
+###
+###
+###
+
+
+
+```
+
+Here's a way to use abstraction to make the above nested loops examples a bit less complicated.
+
+```
+def main():
+    print_square(3)
+
+def print_square(size):
+    for i in range(size):
+            print_row(size)
+
+def print_row(width):
+    print("#" * width)
+
+
+   
+
+main()
+
+'''
+
+Terminal Output:
+###
+###
+###
+
+'''
 
 ```
