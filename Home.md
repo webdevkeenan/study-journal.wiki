@@ -17,4 +17,4 @@ To Record What I learn to reinforce techniques and create a resource for me to r
 + ### [CS50P - Python]
   + ### [Python CS50P Lecture 0 - Function,Variables](https://github.com/webdevkeenan/study-journal/wiki/Python-CS50P-Lecture-0-%E2%80%90-Functions,-Variables) **[Complete]**
   + ### [Python CS50P Lecture 1 - Condtionals](https://github.com/webdevkeenan/study-journal/wiki/Python-CS50P-Lecture-1-%E2%80%90-Conditionals) **[Complete]**
-  + ### [Python CS50P Lecture 2 - Loops]() **[Complete]**
+  + ### [Python CS50P Lecture 2 - Loops](https://github.com/webdevkeenan/study-journal/wiki/Python-CS50P-Lecture-2-%E2%80%90-Loops) **[Complete]**
