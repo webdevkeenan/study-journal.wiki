@@ -16,6 +16,11 @@ Any file that you create with the extension "Py" is a Python file.
 
 Computers only understand zeros and ones. Python is not only a language of code but an interpreter that translates the code into zeroes and ones that the computer can understand. You install Python on your computer. (Sometimes it is preinstalled on some operating systems like Linux.)
 
+* Note Control + L clears the Python Interpreter in Linux (As well as other outputs.)
+
+![Screenshot from 2023-10-04 20-38-30](https://github.com/webdevkeenan/study-journal/assets/42125735/946c9cdf-1d99-4e98-8b08-079e03a810c9)
+
+
 ## Command Line Interface
 
 Python can from Linux/Mac using the command line interface. (C.L.I)
