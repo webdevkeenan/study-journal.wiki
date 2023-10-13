@@ -25,9 +25,7 @@ OR
 
 The value that the user typed for the integer function with base 10 (decimal that python uses) is the wrong data type. 'bob' = str
 
-### Literal 
-
-Literal refers to a value that the user has typed in. (str/int)
+(Literal refers to a value that the user has typed in. str/int)
 
 
 ![Screenshot from 2023-10-13 14-57-16](https://github.com/webdevkeenan/study-journal/assets/42125735/f7f070ab-77e7-4e04-9ae0-5fb53fa1a7d5)
