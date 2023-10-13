@@ -19,5 +19,10 @@ A syntax error is a problem with the code that you have typed. These problems mu
 
 ## ValueError
 
+ValueError: invalid literal for int() with base 10: 'bob'
+
+### Literal 
+
+Literal refers to a value that the user has typed in. (str/int)
 
 ![Screenshot from 2023-10-13 14-57-16](https://github.com/webdevkeenan/study-journal/assets/42125735/f7f070ab-77e7-4e04-9ae0-5fb53fa1a7d5)
