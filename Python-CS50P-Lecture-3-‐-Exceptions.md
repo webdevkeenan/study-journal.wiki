@@ -29,3 +29,19 @@ The value that the user typed for the integer function with base 10 (decimal tha
 
 
 ![Screenshot from 2023-10-13 14-57-16](https://github.com/webdevkeenan/study-journal/assets/42125735/f7f070ab-77e7-4e04-9ae0-5fb53fa1a7d5)
+
+
+## try, except
+
+
+## NameError
+
+## else
+
+## Reprompting, break
+
+## get_int
+
+## pass
+
+## Function Arguments
