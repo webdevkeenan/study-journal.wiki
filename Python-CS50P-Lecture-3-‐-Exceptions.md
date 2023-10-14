@@ -83,8 +83,12 @@ The return value can be used in place of a variable and you can avoid using else
 
 ![Screenshot from 2023-10-14 09-11-35](https://github.com/webdevkeenan/study-journal/assets/42125735/61b94c54-464e-4c93-9e90-a45f992866ff)
 
-
-
 ## pass
+
+The pass keyword is used to catch an error but ignore the error message that is passed to the user. The user will not know about the error.
+
+![Screenshot from 2023-10-14 09-14-58](https://github.com/webdevkeenan/study-journal/assets/42125735/ba9b8f72-c533-4f66-bf3b-b40d59fa08d8)
+
+* Don't forget: When indenting code underneath a function name (def get_int():) every line of code that is indented is a part of that function!
 
 ## Function Arguments
