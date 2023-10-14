@@ -85,10 +85,16 @@ The return value can be used in place of a variable and you can avoid using else
 
 ## pass
 
-The pass keyword is used to catch an error but ignore the error message that is passed to the user. The user will not know about the error.
+The pass keyword is used to catch an error but ignore the error message that is passed to the user. The user will not "know" about the error. In the example below the error messaged is passed and the question "what is x?" is asked again.
 
 ![Screenshot from 2023-10-14 09-14-58](https://github.com/webdevkeenan/study-journal/assets/42125735/ba9b8f72-c533-4f66-bf3b-b40d59fa08d8)
 
 * Don't forget: When indenting code underneath a function name (def get_int():) every line of code that is indented is a part of that function!
 
 ## Function Arguments
+
+We can make our functions more reusable by passing an argument between the parenthesis in a function. The example below uses a variable called "prompt" to return the value to the main function. "What's x?" can then be edited to ask any question without having to change the get_int function. (As far as asking for a number integer goes.)
+
+
+![Screenshot from 2023-10-14 09-28-09](https://github.com/webdevkeenan/study-journal/assets/42125735/5f089b19-9a11-4c42-9db6-991850e02916)
+
