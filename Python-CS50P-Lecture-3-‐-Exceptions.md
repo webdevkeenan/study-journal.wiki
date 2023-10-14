@@ -79,6 +79,12 @@ Don't forget that you can abstract try, else, ValueError to test your code.
 
 In the example above you don't need to use break. Break is used to break out of loops and return not only breaks out of a loop it returns a value. 
 
+The return value can be used in place of a variable and you can avoid using else and break. 
+
+![Screenshot from 2023-10-14 09-11-35](https://github.com/webdevkeenan/study-journal/assets/42125735/61b94c54-464e-4c93-9e90-a45f992866ff)
+
+
+
 ## pass
 
 ## Function Arguments
