@@ -73,6 +73,12 @@ The break keyword can be used in a loop, a conditional, and a try. Break can als
 
 ## get_int
 
+Don't forget that you can abstract try, else, ValueError to test your code.
+
+![Screenshot from 2023-10-14 09-07-14](https://github.com/webdevkeenan/study-journal/assets/42125735/37983df3-4146-465b-b335-82e516b54925)
+
+In the example above you don't need to use break. Break is used to break out of loops and return not only breaks out of a loop it returns a value. 
+
 ## pass
 
 ## Function Arguments
