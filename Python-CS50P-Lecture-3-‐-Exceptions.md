@@ -60,9 +60,12 @@ The keyword else is also used in handling exceptions. It is applied in a similar
 
 ![Screenshot from 2023-10-13 23-56-03](https://github.com/webdevkeenan/study-journal/assets/42125735/69c2cacc-401f-4e48-a2cd-72f980211b78)
 
-
-
 ## Reprompting, break
+
+We can induce an infinite loop with the while keyword to prompt the user to keep inputting answers until the correct value is entered. We can use the break keyword to break the loop when the correct condition is fulfilled. 
+
+![Screenshot from 2023-10-14 00-10-11](https://github.com/webdevkeenan/study-journal/assets/42125735/43390d98-c7f3-4fd7-be73-a8e86784573e)
+
 
 ## get_int
 
