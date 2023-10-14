@@ -39,9 +39,18 @@ If you want to "try" to do something in Python you can check to see If something
 
 ![Screenshot from 2023-10-13 23-36-37](https://github.com/webdevkeenan/study-journal/assets/42125735/1b18f68c-738d-4078-9a3c-c9015c39f9e2)
 
+There is a way to do a catch all version of except but this is bad practice because you will be unable to tell what bugs there are in your code.
 
 
 ## NameError
+
+Name error refers to the code that you write. That you are doing something that the code is incapable of doing. In the example below the print() function cannot execute because the error exists on the int() function. The x variable is never defined and thus the rest of the code will not run.
+
+![Screenshot from 2023-10-13 23-50-30](https://github.com/webdevkeenan/study-journal/assets/42125735/d5ac5148-a88f-4207-ad42-b46d16888792)
+
+
+![Screenshot from 2023-10-13 23-50-15](https://github.com/webdevkeenan/study-journal/assets/42125735/ae950828-cbc1-467e-808c-1a7005e06843)
+
 
 ## else
 
