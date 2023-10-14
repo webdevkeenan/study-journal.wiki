@@ -54,6 +54,14 @@ Name error refers to the code that you write. That you are doing something that 
 
 ## else
 
+The keyword else is also used in handling exceptions. It is applied in a similar way to how it is used in a conditional statement.
+
+![Screenshot from 2023-10-13 23-55-52](https://github.com/webdevkeenan/study-journal/assets/42125735/3fcd1a49-8604-4c92-a19d-9a3f919317b9)
+
+![Screenshot from 2023-10-13 23-56-03](https://github.com/webdevkeenan/study-journal/assets/42125735/69c2cacc-401f-4e48-a2cd-72f980211b78)
+
+
+
 ## Reprompting, break
 
 ## get_int
