@@ -33,6 +33,13 @@ The value that the user typed for the integer function with base 10 (decimal tha
 
 ## try, except
 
+If you want to "try" to do something in Python you can check to see If something in your code goes wrong "except" if something goes wrong you can do something else instead.
+
+![Screenshot from 2023-10-13 23-36-53](https://github.com/webdevkeenan/study-journal/assets/42125735/536966ea-3942-40ab-b242-4af32625ed67)
+
+![Screenshot from 2023-10-13 23-36-37](https://github.com/webdevkeenan/study-journal/assets/42125735/1b18f68c-738d-4078-9a3c-c9015c39f9e2)
+
+
 
 ## NameError
 
