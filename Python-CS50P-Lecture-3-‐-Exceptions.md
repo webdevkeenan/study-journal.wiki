@@ -66,7 +66,10 @@ We can induce an infinite loop with the while keyword to prompt the user to keep
 
 ![Screenshot from 2023-10-14 00-10-11](https://github.com/webdevkeenan/study-journal/assets/42125735/43390d98-c7f3-4fd7-be73-a8e86784573e)
 
-The break keyword can be used in a loop, a conditional, and a try. 
+The break keyword can be used in a loop, a conditional, and a try. Break can also be applied earlier after the code is successfully run and the except keyword will handle the error until the correct data type is entered.
+
+![Screenshot from 2023-10-14 00-15-37](https://github.com/webdevkeenan/study-journal/assets/42125735/5706d5e2-db3b-461c-93d7-f3516b76c3c3)
+
 
 ## get_int
 
