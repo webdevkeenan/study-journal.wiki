@@ -66,6 +66,7 @@ We can induce an infinite loop with the while keyword to prompt the user to keep
 
 ![Screenshot from 2023-10-14 00-10-11](https://github.com/webdevkeenan/study-journal/assets/42125735/43390d98-c7f3-4fd7-be73-a8e86784573e)
 
+The break keyword can be used in a loop, a conditional, and a try. 
 
 ## get_int
 
