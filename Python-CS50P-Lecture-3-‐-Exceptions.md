@@ -54,7 +54,7 @@ Name error refers to the code that you write. That you are doing something that 
 
 ## else
 
-The keyword else is also used in handling exceptions. It is applied in a similar way to how it is used in a conditional statement.
+The keyword else is also used in handling exceptions. It is applied in a similar way to how it is used in a conditional statement. else is only executed if you use the try keyword and succeeded. If you do not use the else keyword and leave the print statement at the bottom then the code will be seen as mutually exclusive and therefore not run properly.
 
 ![Screenshot from 2023-10-13 23-55-52](https://github.com/webdevkeenan/study-journal/assets/42125735/3fcd1a49-8604-4c92-a19d-9a3f919317b9)
 
